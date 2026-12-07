@@ -1,0 +1,2 @@
+# These are byte-pinned historical snapshots; never apply checkout line conversion.
+* -text
