@@ -1,0 +1,14 @@
+{
+  "result": "PASS_LOCAL_GENERIC_SECRET_PATTERN_AND_INPUT_SCOPE_REVIEW",
+  "content_objects_scanned": 681,
+  "actual_keychain_or_auth_file_access": false,
+  "findings": [],
+  "excluded_inputs": [
+    "All Keychain and signing private identities",
+    "Application Support, chats, drafts, user state",
+    "Real camera imagery/video and raw SDP",
+    "Runtime auth and vendor activation/licence files"
+  ],
+  "media_review": "Three synthetic labelled MOCK fixtures and app icons only; required signed binary resources retained",
+  "limit": "Generic pattern scan cannot substitute for existing-key byte scan; Windows independent scan is coordinated separately."
+}

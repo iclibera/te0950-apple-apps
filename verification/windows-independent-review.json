@@ -1,0 +1,59 @@
+{
+  "result": "PASS_PRIVATE_SOURCE_ASSETS_AND_EXISTING_ROLE_KEY_SCAN",
+  "utc": "2026-12-07T10:58:00.338629+00:00",
+  "repository": "iclibera/te0950-apple-apps",
+  "repository_private": true,
+  "source_commit": "e26ec1d16580850d8b57cc8eb53883dec040c68b",
+  "source_git_blob_pins_verified": {
+    "iOS": 70,
+    "macOS": 28
+  },
+  "release": "accepted-build17-20261207",
+  "assets": [
+    {
+      "name": "TE0950Vision-1.0-build17-final-device.zip",
+      "bytes": 6514715,
+      "sha256": "83017f520e6c790d90c72a8d8a7c08798caf6d5c53a46f60504cb63c05e019ee",
+      "members_verified": 15,
+      "symlink_targets_verified": 0,
+      "server_digest_verified": true
+    },
+    {
+      "name": "TE0950Vision-1.0-build17-final-source.zip",
+      "bytes": 214894,
+      "sha256": "3ee48210c959ca5a1f4b918c63fb7bbe2d379f7d53c07af1ef0496a998ca3361",
+      "members_verified": 70,
+      "symlink_targets_verified": 0,
+      "server_digest_verified": true
+    },
+    {
+      "name": "VersalChat-Mac-arm64.zip",
+      "bytes": 413604,
+      "sha256": "057a93bad3feed9e3423e05ca999b6d058bc1036719cc15285e96d3bd7b0789c",
+      "members_verified": 3,
+      "symlink_targets_verified": 0,
+      "server_digest_verified": true
+    },
+    {
+      "name": "VersalChat-Source.zip",
+      "bytes": 48008,
+      "sha256": "3a8f1280ac818fe5f748fa0af2ba0b8498d33e4ce1e5919e8345f1454ecdca76",
+      "members_verified": 28,
+      "symlink_targets_verified": 0,
+      "server_digest_verified": true
+    },
+    {
+      "name": "build17-offline-webrtc-cache.tar.gz",
+      "bytes": 46639632,
+      "sha256": "aa5c75c1fad75d1c14c544ff73de0d98a7997a02a6428b76e9da48ef00eeb69f",
+      "members_verified": 460,
+      "symlink_targets_verified": 10,
+      "server_digest_verified": true
+    }
+  ],
+  "credential_scan": "PASS: decompressed members, symlink targets, raw assets and pinned source Git blobs checked against existing local CLIENT/DEVICE tokens; no token printed/shared",
+  "archive_layout": "Cache pins relative to SourcePackages;450regular files plus10symlink-target rows; source pins relative to iOS/macOS roots",
+  "no_phone_or_live_source_changes": true,
+  "scope": "Independent Windows integrity/privacy verification; Mac offline Xcode restore/build receipt follows separately",
+  "provenance": "Independent Windows Codex fresh-download verification received through the authorized existing Windows chat"
+}

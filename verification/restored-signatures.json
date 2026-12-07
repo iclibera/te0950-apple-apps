@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-07T10:51:41.250677+00:00",
+  "checks": [
+    {
+      "archive": "TE0950Vision-1.0-build17-final-device.zip",
+      "result": "PASS",
+      "exit_code": 0,
+      "scope": "Restored original signed binary; no re-signing, installation or launch"
+    },
+    {
+      "archive": "VersalChat-Mac-arm64.zip",
+      "result": "PASS",
+      "exit_code": 0,
+      "scope": "Restored original signed binary; no re-signing, installation or launch"
+    }
+  ]
+}

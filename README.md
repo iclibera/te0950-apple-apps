@@ -4,6 +4,10 @@ This repository preserves the accepted iPhone TE0950 Vision **1.0 build 17** and
 
 The private release `accepted-build17-20261207` contains the original signed device/source ZIPs, the original Mac app/source ZIPs, and the pinned offline WebRTC cache. Binary ZIP hashes preserve the already accepted binaries; rebuilding creates new products and does not promise byte-identical signatures. No phone installation or new board test is part of preservation.
 
+Verified on 7 December 2026 from a fresh remote clone and release download: all 98 original source members and all 576 regular-file/symlink archive members match their pins; all five server asset sizes and SHA256 digests match. Original downloaded iPhone and Mac app signatures verify strictly without re-signing. The offline restore runner passed 69 iPhone core tests, complete native iPhone Simulator compilation, a Mac app build and all 16 Mac tests. External connections were denied by the test policy; loopback fixtures were allowed. Receipts are under `verification/`. The working apps and credentials remained unchanged.
+
+Windows Codex independently downloaded and verified the private repository and every release asset/member, checked the 98 source Git blobs, and scanned the decompressed contents against the existing CLIENT/DEVICE key bytes without exposing them. Its safe receipt is `verification/windows-independent-review.json`.
+
 ## Restore
 
 Authenticate GitHub locally using your own account; never put tokens in commands or URLs. Clone this PRIVATE repository into an empty directory. Download all release assets using `gh release download accepted-build17-20261207 --repo iclibera/te0950-apple-apps --dir payloads`. Verify repository visibility first: `gh repo view iclibera/te0950-apple-apps --json visibility` must say PRIVATE.

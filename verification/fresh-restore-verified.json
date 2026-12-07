@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-07T10:56:00.318209+00:00",
+  "result": "PASS_FRESH_REMOTE_RESTORE_OFFLINE_BUILD_AND_TEST",
+  "source_archive_commit": "e26ec1d16580850d8b57cc8eb53883dec040c68b",
+  "restore_checkout_commit": "018a2c7ee77e992158e190831fc7a75290666f80",
+  "release_tag": "accepted-build17-20261207",
+  "fresh_remote_clone_and_asset_download": true,
+  "all98_original_source_members_match": true,
+  "all5_assets_and576_regular_or_link_members_match": true,
+  "pinned_WebRTC_version": "158.0.0",
+  "pinned_WebRTC_revision": "3b7fca3bf68209386d7c9818235bd178281f90af",
+  "offline_cache_member_count": 460,
+  "offline_cache_uses_original_working_path_or_git_alternates": false,
+  "external_network_denial_probe_errno": 1,
+  "loopback_test_connections_allowed": true,
+  "offline_policy": "scripts/offline.sb",
+  "restored_signed_binary_verification": [
+    {
+      "archive": "TE0950Vision-1.0-build17-final-device.zip",
+      "result": "PASS",
+      "exit_code": 0,
+      "scope": "Restored original signed binary; no re-signing, installation or launch"
+    },
+    {
+      "archive": "VersalChat-Mac-arm64.zip",
+      "result": "PASS",
+      "exit_code": 0,
+      "scope": "Restored original signed binary; no re-signing, installation or launch"
+    }
+  ],
+  "build_test_logs": [
+    {
+      "name": "iOSCore.log",
+      "sha256": "d5ee86b1f848e3bd2b6f6de9b95c791c001ae645c6190029dc5015e74a591584",
+      "bytes": 18587,
+      "test_totals": [
+        69,
+        0
+      ],
+      "build_succeeded": true,
+      "dependency_fetch_or_download_lines": 0
+    },
+    {
+      "name": "iOSSimulator.log",
+      "sha256": "88afeb1583ea2caa0f2c0a2511840d0ef39aebb03eab9e4251d6b7b162381b0b",
+      "bytes": 280905,
+      "test_totals": null,
+      "build_succeeded": true,
+      "dependency_fetch_or_download_lines": 0
+    },
+    {
+      "name": "MacBuild.log",
+      "sha256": "084815658ca4cdef943b617ec3de3f5e60401a72a551eff18d10a9bf5f2d0f2e",
+      "bytes": 755,
+      "test_totals": null,
+      "build_succeeded": true,
+      "dependency_fetch_or_download_lines": 0
+    },
+    {
+      "name": "MacTests.log",
+      "sha256": "e2d1457e03fe062c8e31ff89a700fec6d19e0d4b90f2c8d48ffca4bf42518006",
+      "bytes": 5414,
+      "test_totals": [
+        16,
+        0
+      ],
+      "build_succeeded": true,
+      "dependency_fetch_or_download_lines": 0
+    }
+  ],
+  "physical_phone_access_or_installation": false,
+  "live_app_or_board_mutation": false,
+  "working_69_iOS_build_pins_and28_Mac_source_members_still_match": true,
+  "credentials_read_exported_or_replaced": false,
+  "restoration_scope": "Archived exact binaries restored and strictly signature-verified separately from newly compiled Simulator/Mac products. New signatures are not promised byte-identical. Runtime/network acceptance was not repeated for preservation.",
+  "setup_corrections": "Initial nested SwiftPM/Xcode manifest sandbox errors were resolved in restore invocation only; outer network-denial policy stayed enabled. Byte-pinned app sources unchanged. macOS sandbox policy allows loopback by operation and denies external connections; broad local network exception was rejected during setup."
+}
