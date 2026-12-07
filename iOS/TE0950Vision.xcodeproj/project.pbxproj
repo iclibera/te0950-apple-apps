@@ -1,0 +1,1297 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01DD4580AF66CFFDC5D07875 /* TE0950Core.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B867E7B9ECE596A62A8EBA4F /* TE0950Core.framework */; };
+		0491307D11EE189529DF55F1 /* ViewerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28E5DBC188FD784170C049D6 /* ViewerModel.swift */; };
+		064B8541C08E6B86015F23AD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D56D1F8141A121635965710E /* Assets.xcassets */; };
+		06ACF994B76FAE5C0992E797 /* DirectSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B9D132F2183D6530490C26 /* DirectSession.swift */; };
+		0B48947AF663C4D59F1B0F65 /* ServerEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = C522446D8B4ED881D3CE4D39 /* ServerEndpoint.swift */; };
+		163DBA772D8372D75238CB00 /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = 79FF1D259DD2E024763FD4AB /* WebRTC */; };
+		166E48051D2058D95777219C /* TE0950Core.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = B867E7B9ECE596A62A8EBA4F /* TE0950Core.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		236BAFC6B511527AA4A41D0A /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDE3F3280AAB53B941122F1 /* KeychainStore.swift */; };
+		2EDD5BAE779E404E3476B29A /* HTTPSFallbackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECE8DAEA1EE085D007B69F9 /* HTTPSFallbackTests.swift */; };
+		2F38B7CC20F331CD7204422D /* MJPEGParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 576251C08C40C9815B7D103D /* MJPEGParser.swift */; };
+		36BD9C6FD730DB91050A2FA6 /* HTTPVideoParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7518E9C7A4C5AFD0085E19C7 /* HTTPVideoParser.swift */; };
+		38961315674B12602358915B /* VisionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335E1E578A3EC7BFB705606D /* VisionState.swift */; };
+		394F4A84532FBA041282BC58 /* HTTPSRelaySession.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0F24325EC1AA42BB33675E /* HTTPSRelaySession.swift */; };
+		3D04F13560A635887F922D72 /* PrivateDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08411D3D1AA7DADF4F9E05D1 /* PrivateDiagnostics.swift */; };
+		3F671441C210292B9537352E /* ViewerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 889541A67DAA0BAF3061DD77 /* ViewerScreen.swift */; };
+		41C295E4FDCB6D481B10CC7B /* ViewerContinuityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5177C5F735F0C347AD952CC1 /* ViewerContinuityTests.swift */; };
+		4250C5379E78B14A2CCB8B77 /* DirectVideoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 388F01B0CE22516FDA0411A1 /* DirectVideoTests.swift */; };
+		4966689DFF2DB062B0174FB0 /* ViewerContinuity.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20F0BF5241964E56E50373A /* ViewerContinuity.swift */; };
+		4A3D7A86AD1B4EBBDCA7E032 /* FrameDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5440C6A96454488D891DE58D /* FrameDecoder.swift */; };
+		51A34CD23C6F3C8ABD18E8AF /* ConnectionSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A312C694274BBCED38CEE47 /* ConnectionSettings.swift */; };
+		52FAA58CF35184135A8069C5 /* DirectVideoContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4FC780822BFD97FAA369449 /* DirectVideoContract.swift */; };
+		6DB63B33FA9A823FCEF90367 /* MJPEGParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88E274926993F4B872DD23D0 /* MJPEGParserTests.swift */; };
+		6FA99A73EC48BCDF3BE98340 /* TE0950VisionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23DE6F21D1C91F4BD3A55627 /* TE0950VisionApp.swift */; };
+		7A5452470269EF9D2AB66FE3 /* VisionTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87BCA6DF98252E898207D84C /* VisionTransport.swift */; };
+		860A6202ABC7E6D5F50E658F /* SetupMockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62097C811D0BB72960B05C9E /* SetupMockTests.swift */; };
+		885A3DFCDF320D12A0C727B3 /* TE0950Core.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B867E7B9ECE596A62A8EBA4F /* TE0950Core.framework */; };
+		8B555E74F6A0D02E54000260 /* HTTPSFallback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42395021E18F838F2F098BE5 /* HTTPSFallback.swift */; };
+		98CE56DC2C61525CEFC8AF13 /* RelayIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14C9C1E7A7E8C7413DB7312 /* RelayIntegrationTests.swift */; };
+		A5A0A3B0383629490D303CAC /* TE0950Core.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = B867E7B9ECE596A62A8EBA4F /* TE0950Core.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		ABB08E039BC47B496480FE3D /* AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA543045308EC02F43131E7 /* AppTests.swift */; };
+		AE1178F6AA6505CF4D0815E2 /* I420VideoRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D8E4818FC92FF0C11535FBF /* I420VideoRenderer.swift */; };
+		B482A2B70EB28DB6B7191EDB /* I420VideoRendererTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33BE84CCD3694A6D94969E4D /* I420VideoRendererTests.swift */; };
+		B705893D686E3C5C3A04A4E6 /* ViewerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37476C152966E6A8BA95F73A /* ViewerUITests.swift */; };
+		C20DE83AE18869B180664B90 /* NativeMediaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3673E3B68F53204722F7AEE5 /* NativeMediaTests.swift */; };
+		C2250514D09E780D257E195B /* StateAndSecurityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842B13EA972C399A3E71E526 /* StateAndSecurityTests.swift */; };
+		D24A4EF375EE296B279E9F8D /* HTTPVideoParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3133DB566092F82986AE86 /* HTTPVideoParserTests.swift */; };
+		D2EF8441C3B3306BF8FB498C /* WebRTCPeer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8AE22AAFE4675327B269F02 /* WebRTCPeer.swift */; };
+		E09703034A719BB0A1DE34B1 /* RouteIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A53D9F83396F51B3E37C69F /* RouteIdentity.swift */; };
+		F071CE4F43576D39250505F4 /* ShortLeaseUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E5A5FCE93355BE092E249FD /* ShortLeaseUITests.swift */; };
+		F6A4A7D5FA49D2E7236F7D20 /* ViewerMockUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A9975131666641BEF19320E /* ViewerMockUITests.swift */; };
+		FE954E7FBA4EFD6941D8F109 /* VisionAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98D7989F56551F0A60A6312C /* VisionAPI.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1BFEADAFC2F3A81D5079A122 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41794366A547B1B0781A2826 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB25D646612C1A82DF863A2D;
+			remoteInfo = TE0950Vision;
+		};
+		305F6E016DB0729DEBF4BA4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41794366A547B1B0781A2826 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB25D646612C1A82DF863A2D;
+			remoteInfo = TE0950Vision;
+		};
+		4BDCF4E4244FE74E3F72A763 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41794366A547B1B0781A2826 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB25D646612C1A82DF863A2D;
+			remoteInfo = TE0950Vision;
+		};
+		4C58AAE6FFE0AC8831A9A635 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41794366A547B1B0781A2826 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB25D646612C1A82DF863A2D;
+			remoteInfo = TE0950Vision;
+		};
+		601BE9F69CAA11E66E9ED58C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41794366A547B1B0781A2826 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 891B703D0EEFB62E54BE6CCC;
+			remoteInfo = TE0950Core;
+		};
+		C720C6082E389EC29DAA5DA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41794366A547B1B0781A2826 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 891B703D0EEFB62E54BE6CCC;
+			remoteInfo = TE0950Core;
+		};
+		D68602194045FCA1CB0A8392 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41794366A547B1B0781A2826 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB25D646612C1A82DF863A2D;
+			remoteInfo = TE0950Vision;
+		};
+		FAF1985F6611C98625B993D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41794366A547B1B0781A2826 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB25D646612C1A82DF863A2D;
+			remoteInfo = TE0950Vision;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		14CBF78E6F21D18AB1FCB684 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				A5A0A3B0383629490D303CAC /* TE0950Core.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC64D5B5DF7A68511BFB31D8 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				166E48051D2058D95777219C /* TE0950Core.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		08411D3D1AA7DADF4F9E05D1 /* PrivateDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivateDiagnostics.swift; sourceTree = "<group>"; };
+		096E56296DC43BB2AAC6F660 /* TE0950CoreTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TE0950CoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A9975131666641BEF19320E /* ViewerMockUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerMockUITests.swift; sourceTree = "<group>"; };
+		23DE6F21D1C91F4BD3A55627 /* TE0950VisionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TE0950VisionApp.swift; sourceTree = "<group>"; };
+		26C5E2D3CB40EBAB4CD25AE8 /* TE0950MockHarness.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TE0950MockHarness.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		28E5DBC188FD784170C049D6 /* ViewerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerModel.swift; sourceTree = "<group>"; };
+		2A312C694274BBCED38CEE47 /* ConnectionSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionSettings.swift; sourceTree = "<group>"; };
+		335E1E578A3EC7BFB705606D /* VisionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionState.swift; sourceTree = "<group>"; };
+		33BE84CCD3694A6D94969E4D /* I420VideoRendererTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = I420VideoRendererTests.swift; sourceTree = "<group>"; };
+		3673E3B68F53204722F7AEE5 /* NativeMediaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeMediaTests.swift; sourceTree = "<group>"; };
+		37476C152966E6A8BA95F73A /* ViewerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerUITests.swift; sourceTree = "<group>"; };
+		388F01B0CE22516FDA0411A1 /* DirectVideoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectVideoTests.swift; sourceTree = "<group>"; };
+		3E5A5FCE93355BE092E249FD /* ShortLeaseUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortLeaseUITests.swift; sourceTree = "<group>"; };
+		42395021E18F838F2F098BE5 /* HTTPSFallback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPSFallback.swift; sourceTree = "<group>"; };
+		5177C5F735F0C347AD952CC1 /* ViewerContinuityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerContinuityTests.swift; sourceTree = "<group>"; };
+		5440C6A96454488D891DE58D /* FrameDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameDecoder.swift; sourceTree = "<group>"; };
+		576251C08C40C9815B7D103D /* MJPEGParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MJPEGParser.swift; sourceTree = "<group>"; };
+		5DDE3F3280AAB53B941122F1 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		62097C811D0BB72960B05C9E /* SetupMockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupMockTests.swift; sourceTree = "<group>"; };
+		6A53D9F83396F51B3E37C69F /* RouteIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteIdentity.swift; sourceTree = "<group>"; };
+		7518E9C7A4C5AFD0085E19C7 /* HTTPVideoParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPVideoParser.swift; sourceTree = "<group>"; };
+		842B13EA972C399A3E71E526 /* StateAndSecurityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateAndSecurityTests.swift; sourceTree = "<group>"; };
+		87BCA6DF98252E898207D84C /* VisionTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionTransport.swift; sourceTree = "<group>"; };
+		889541A67DAA0BAF3061DD77 /* ViewerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerScreen.swift; sourceTree = "<group>"; };
+		88E274926993F4B872DD23D0 /* MJPEGParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MJPEGParserTests.swift; sourceTree = "<group>"; };
+		8ECE8DAEA1EE085D007B69F9 /* HTTPSFallbackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPSFallbackTests.swift; sourceTree = "<group>"; };
+		98D7989F56551F0A60A6312C /* VisionAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionAPI.swift; sourceTree = "<group>"; };
+		9D8E4818FC92FF0C11535FBF /* I420VideoRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = I420VideoRenderer.swift; sourceTree = "<group>"; };
+		A816B99E1D3E06F62CAAF96B /* TE0950RelayTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TE0950RelayTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9B9D132F2183D6530490C26 /* DirectSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectSession.swift; sourceTree = "<group>"; };
+		AA3133DB566092F82986AE86 /* HTTPVideoParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPVideoParserTests.swift; sourceTree = "<group>"; };
+		AAA543045308EC02F43131E7 /* AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTests.swift; sourceTree = "<group>"; };
+		B4FC780822BFD97FAA369449 /* DirectVideoContract.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectVideoContract.swift; sourceTree = "<group>"; };
+		B867E7B9ECE596A62A8EBA4F /* TE0950Core.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = TE0950Core.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1067EB12B92DE2E703818FF /* TE0950UITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TE0950UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20F0BF5241964E56E50373A /* ViewerContinuity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerContinuity.swift; sourceTree = "<group>"; };
+		C522446D8B4ED881D3CE4D39 /* ServerEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerEndpoint.swift; sourceTree = "<group>"; };
+		C53E5F85F833DC1CAB04C1EE /* TE0950Vision.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TE0950Vision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB0F24325EC1AA42BB33675E /* HTTPSRelaySession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPSRelaySession.swift; sourceTree = "<group>"; };
+		D56D1F8141A121635965710E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D8AE22AAFE4675327B269F02 /* WebRTCPeer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRTCPeer.swift; sourceTree = "<group>"; };
+		E14C9C1E7A7E8C7413DB7312 /* RelayIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayIntegrationTests.swift; sourceTree = "<group>"; };
+		E5205EAEE63F7C783A6A4EB5 /* TE0950AppTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TE0950AppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4A9FDFFB9AA91677140B31F /* TE0950MockUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TE0950MockUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDFFC89A60C3810BC03C845F /* TE0950LeaseUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TE0950LeaseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		604120C4CF7BF6991B774A0C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01DD4580AF66CFFDC5D07875 /* TE0950Core.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2290305ED7C577E2A6A37D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				885A3DFCDF320D12A0C727B3 /* TE0950Core.framework in Frameworks */,
+				163DBA772D8372D75238CB00 /* WebRTC in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		05E9A3D3D20C75A17864A4D0 /* Mock */ = {
+			isa = PBXGroup;
+			children = (
+				E14C9C1E7A7E8C7413DB7312 /* RelayIntegrationTests.swift */,
+				62097C811D0BB72960B05C9E /* SetupMockTests.swift */,
+				3E5A5FCE93355BE092E249FD /* ShortLeaseUITests.swift */,
+				1A9975131666641BEF19320E /* ViewerMockUITests.swift */,
+			);
+			path = Mock;
+			sourceTree = "<group>";
+		};
+		18E3A2053370B504EE3273AC /* CoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				388F01B0CE22516FDA0411A1 /* DirectVideoTests.swift */,
+				8ECE8DAEA1EE085D007B69F9 /* HTTPSFallbackTests.swift */,
+				AA3133DB566092F82986AE86 /* HTTPVideoParserTests.swift */,
+				88E274926993F4B872DD23D0 /* MJPEGParserTests.swift */,
+				842B13EA972C399A3E71E526 /* StateAndSecurityTests.swift */,
+				5177C5F735F0C347AD952CC1 /* ViewerContinuityTests.swift */,
+			);
+			path = CoreTests;
+			sourceTree = "<group>";
+		};
+		1B8F6901CDC87F2BF0CE01E5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				5F99F23F7E3D1E1D2C7D6C6F /* App */,
+				72EB2AA117E6F32EDAA12EE7 /* Core */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		5F99F23F7E3D1E1D2C7D6C6F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2A312C694274BBCED38CEE47 /* ConnectionSettings.swift */,
+				5440C6A96454488D891DE58D /* FrameDecoder.swift */,
+				CB0F24325EC1AA42BB33675E /* HTTPSRelaySession.swift */,
+				9D8E4818FC92FF0C11535FBF /* I420VideoRenderer.swift */,
+				5DDE3F3280AAB53B941122F1 /* KeychainStore.swift */,
+				08411D3D1AA7DADF4F9E05D1 /* PrivateDiagnostics.swift */,
+				6A53D9F83396F51B3E37C69F /* RouteIdentity.swift */,
+				23DE6F21D1C91F4BD3A55627 /* TE0950VisionApp.swift */,
+				28E5DBC188FD784170C049D6 /* ViewerModel.swift */,
+				889541A67DAA0BAF3061DD77 /* ViewerScreen.swift */,
+				D8AE22AAFE4675327B269F02 /* WebRTCPeer.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		72EB2AA117E6F32EDAA12EE7 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A9B9D132F2183D6530490C26 /* DirectSession.swift */,
+				B4FC780822BFD97FAA369449 /* DirectVideoContract.swift */,
+				42395021E18F838F2F098BE5 /* HTTPSFallback.swift */,
+				7518E9C7A4C5AFD0085E19C7 /* HTTPVideoParser.swift */,
+				576251C08C40C9815B7D103D /* MJPEGParser.swift */,
+				C522446D8B4ED881D3CE4D39 /* ServerEndpoint.swift */,
+				C20F0BF5241964E56E50373A /* ViewerContinuity.swift */,
+				98D7989F56551F0A60A6312C /* VisionAPI.swift */,
+				335E1E578A3EC7BFB705606D /* VisionState.swift */,
+				87BCA6DF98252E898207D84C /* VisionTransport.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		831DA8360792BC19BD65B0EB = {
+			isa = PBXGroup;
+			children = (
+				D56D1F8141A121635965710E /* Assets.xcassets */,
+				05E9A3D3D20C75A17864A4D0 /* Mock */,
+				1B8F6901CDC87F2BF0CE01E5 /* Sources */,
+				D022031D14FE610E00514C93 /* Tests */,
+				E55CD74C8E61D1F2655E14B0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ACC9FA8B56B63728168744ED /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				37476C152966E6A8BA95F73A /* ViewerUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		D022031D14FE610E00514C93 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				E8D868143ED225E10847F67A /* AppTests */,
+				18E3A2053370B504EE3273AC /* CoreTests */,
+				ACC9FA8B56B63728168744ED /* UITests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		E55CD74C8E61D1F2655E14B0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E5205EAEE63F7C783A6A4EB5 /* TE0950AppTests.xctest */,
+				B867E7B9ECE596A62A8EBA4F /* TE0950Core.framework */,
+				096E56296DC43BB2AAC6F660 /* TE0950CoreTests.xctest */,
+				FDFFC89A60C3810BC03C845F /* TE0950LeaseUITests.xctest */,
+				26C5E2D3CB40EBAB4CD25AE8 /* TE0950MockHarness.xctest */,
+				F4A9FDFFB9AA91677140B31F /* TE0950MockUITests.xctest */,
+				A816B99E1D3E06F62CAAF96B /* TE0950RelayTests.xctest */,
+				C1067EB12B92DE2E703818FF /* TE0950UITests.xctest */,
+				C53E5F85F833DC1CAB04C1EE /* TE0950Vision.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E8D868143ED225E10847F67A /* AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				AAA543045308EC02F43131E7 /* AppTests.swift */,
+				33BE84CCD3694A6D94969E4D /* I420VideoRendererTests.swift */,
+				3673E3B68F53204722F7AEE5 /* NativeMediaTests.swift */,
+			);
+			path = AppTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4D80EEFF43BB2D841E544BC7 /* TE0950MockUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DEEABF0FF0B90F13D3415A28 /* Build configuration list for PBXNativeTarget "TE0950MockUITests" */;
+			buildPhases = (
+				AEE1189114E5D5956771BEAE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE3F91608D0AC7AF7701D5CE /* PBXTargetDependency */,
+			);
+			name = TE0950MockUITests;
+			packageProductDependencies = (
+			);
+			productName = TE0950MockUITests;
+			productReference = F4A9FDFFB9AA91677140B31F /* TE0950MockUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		5ACCEC381CEB3D3FEABDF3D9 /* TE0950UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5EBC1FFA8993CF7EC2EE32C /* Build configuration list for PBXNativeTarget "TE0950UITests" */;
+			buildPhases = (
+				5E1A819A11718258FEF7347D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CB93E5434EA58E22B0A1BA96 /* PBXTargetDependency */,
+			);
+			name = TE0950UITests;
+			packageProductDependencies = (
+			);
+			productName = TE0950UITests;
+			productReference = C1067EB12B92DE2E703818FF /* TE0950UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		61586853E20FE58FDA97C650 /* TE0950MockHarness */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC3CB46E4C297B24B1E172A5 /* Build configuration list for PBXNativeTarget "TE0950MockHarness" */;
+			buildPhases = (
+				D577A98795EE9F31D32889EF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				22D54D23817F162EF019BAEE /* PBXTargetDependency */,
+			);
+			name = TE0950MockHarness;
+			packageProductDependencies = (
+			);
+			productName = TE0950MockHarness;
+			productReference = 26C5E2D3CB40EBAB4CD25AE8 /* TE0950MockHarness.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		891B703D0EEFB62E54BE6CCC /* TE0950Core */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89A4AB856CCBC00B6CB96DEC /* Build configuration list for PBXNativeTarget "TE0950Core" */;
+			buildPhases = (
+				E3DA067D816B5DB0F44F3462 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TE0950Core;
+			packageProductDependencies = (
+			);
+			productName = TE0950Core;
+			productReference = B867E7B9ECE596A62A8EBA4F /* TE0950Core.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		B5A461DB6C3ADC1E477AD05B /* TE0950LeaseUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9EB38E99B7C098892F169D4E /* Build configuration list for PBXNativeTarget "TE0950LeaseUITests" */;
+			buildPhases = (
+				F99B98BED8F0322F8AA90847 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				933B0FE94449067A67C8898A /* PBXTargetDependency */,
+			);
+			name = TE0950LeaseUITests;
+			packageProductDependencies = (
+			);
+			productName = TE0950LeaseUITests;
+			productReference = FDFFC89A60C3810BC03C845F /* TE0950LeaseUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E5A80C3C680049EE2B95F181 /* TE0950AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0366A560685A24FF81E1873 /* Build configuration list for PBXNativeTarget "TE0950AppTests" */;
+			buildPhases = (
+				CF26D973004B855D3E72581B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6EE0F7162EF629EF49350E1E /* PBXTargetDependency */,
+			);
+			name = TE0950AppTests;
+			packageProductDependencies = (
+			);
+			productName = TE0950AppTests;
+			productReference = E5205EAEE63F7C783A6A4EB5 /* TE0950AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EB25D646612C1A82DF863A2D /* TE0950Vision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 62D4CE66C8CB97A900E3C57C /* Build configuration list for PBXNativeTarget "TE0950Vision" */;
+			buildPhases = (
+				A653305E61F5B7FDE7B05123 /* Sources */,
+				C5EA8D75EB6F4882411706F2 /* Resources */,
+				E2290305ED7C577E2A6A37D6 /* Frameworks */,
+				14CBF78E6F21D18AB1FCB684 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7FCA05F69F8CE6D20FF34689 /* PBXTargetDependency */,
+			);
+			name = TE0950Vision;
+			packageProductDependencies = (
+				79FF1D259DD2E024763FD4AB /* WebRTC */,
+			);
+			productName = TE0950Vision;
+			productReference = C53E5F85F833DC1CAB04C1EE /* TE0950Vision.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F5F7292F8F742CF2C5A46A0B /* TE0950CoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84C809969AA74AE74C9D1BD7 /* Build configuration list for PBXNativeTarget "TE0950CoreTests" */;
+			buildPhases = (
+				10A4C3F10E0062CC6C8DEF4A /* Sources */,
+				604120C4CF7BF6991B774A0C /* Frameworks */,
+				DC64D5B5DF7A68511BFB31D8 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7AF260B57A55C8BC4E607CB7 /* PBXTargetDependency */,
+			);
+			name = TE0950CoreTests;
+			packageProductDependencies = (
+			);
+			productName = TE0950CoreTests;
+			productReference = 096E56296DC43BB2AAC6F660 /* TE0950CoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FD232ADE29FD95808B2486DA /* TE0950RelayTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D2D33679396C6F49D76A380 /* Build configuration list for PBXNativeTarget "TE0950RelayTests" */;
+			buildPhases = (
+				F74EF2A585F832130BD6683B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5E4A461A3CCCF81C7CA90FE1 /* PBXTargetDependency */,
+			);
+			name = TE0950RelayTests;
+			packageProductDependencies = (
+			);
+			productName = TE0950RelayTests;
+			productReference = A816B99E1D3E06F62CAAF96B /* TE0950RelayTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		41794366A547B1B0781A2826 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4D80EEFF43BB2D841E544BC7 = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+						TestTargetID = EB25D646612C1A82DF863A2D;
+					};
+					5ACCEC381CEB3D3FEABDF3D9 = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+						TestTargetID = EB25D646612C1A82DF863A2D;
+					};
+					61586853E20FE58FDA97C650 = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+					};
+					891B703D0EEFB62E54BE6CCC = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+					};
+					B5A461DB6C3ADC1E477AD05B = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+						TestTargetID = EB25D646612C1A82DF863A2D;
+					};
+					E5A80C3C680049EE2B95F181 = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+					};
+					EB25D646612C1A82DF863A2D = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+					};
+					F5F7292F8F742CF2C5A46A0B = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+					};
+					FD232ADE29FD95808B2486DA = {
+						DevelopmentTeam = 2BJ8ADN2G9;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5C12854831DA7627A4B94E5E /* Build configuration list for PBXProject "TE0950Vision" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 831DA8360792BC19BD65B0EB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				93DE2A9140053A5A2C2B8324 /* XCRemoteSwiftPackageReference "WebRTC" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E5A80C3C680049EE2B95F181 /* TE0950AppTests */,
+				891B703D0EEFB62E54BE6CCC /* TE0950Core */,
+				F5F7292F8F742CF2C5A46A0B /* TE0950CoreTests */,
+				B5A461DB6C3ADC1E477AD05B /* TE0950LeaseUITests */,
+				61586853E20FE58FDA97C650 /* TE0950MockHarness */,
+				4D80EEFF43BB2D841E544BC7 /* TE0950MockUITests */,
+				FD232ADE29FD95808B2486DA /* TE0950RelayTests */,
+				5ACCEC381CEB3D3FEABDF3D9 /* TE0950UITests */,
+				EB25D646612C1A82DF863A2D /* TE0950Vision */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C5EA8D75EB6F4882411706F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				064B8541C08E6B86015F23AD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		10A4C3F10E0062CC6C8DEF4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4250C5379E78B14A2CCB8B77 /* DirectVideoTests.swift in Sources */,
+				2EDD5BAE779E404E3476B29A /* HTTPSFallbackTests.swift in Sources */,
+				D24A4EF375EE296B279E9F8D /* HTTPVideoParserTests.swift in Sources */,
+				6DB63B33FA9A823FCEF90367 /* MJPEGParserTests.swift in Sources */,
+				C2250514D09E780D257E195B /* StateAndSecurityTests.swift in Sources */,
+				41C295E4FDCB6D481B10CC7B /* ViewerContinuityTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E1A819A11718258FEF7347D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B705893D686E3C5C3A04A4E6 /* ViewerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A653305E61F5B7FDE7B05123 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51A34CD23C6F3C8ABD18E8AF /* ConnectionSettings.swift in Sources */,
+				4A3D7A86AD1B4EBBDCA7E032 /* FrameDecoder.swift in Sources */,
+				394F4A84532FBA041282BC58 /* HTTPSRelaySession.swift in Sources */,
+				AE1178F6AA6505CF4D0815E2 /* I420VideoRenderer.swift in Sources */,
+				236BAFC6B511527AA4A41D0A /* KeychainStore.swift in Sources */,
+				3D04F13560A635887F922D72 /* PrivateDiagnostics.swift in Sources */,
+				E09703034A719BB0A1DE34B1 /* RouteIdentity.swift in Sources */,
+				6FA99A73EC48BCDF3BE98340 /* TE0950VisionApp.swift in Sources */,
+				0491307D11EE189529DF55F1 /* ViewerModel.swift in Sources */,
+				3F671441C210292B9537352E /* ViewerScreen.swift in Sources */,
+				D2EF8441C3B3306BF8FB498C /* WebRTCPeer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEE1189114E5D5956771BEAE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6A4A7D5FA49D2E7236F7D20 /* ViewerMockUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF26D973004B855D3E72581B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABB08E039BC47B496480FE3D /* AppTests.swift in Sources */,
+				B482A2B70EB28DB6B7191EDB /* I420VideoRendererTests.swift in Sources */,
+				C20DE83AE18869B180664B90 /* NativeMediaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D577A98795EE9F31D32889EF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				860A6202ABC7E6D5F50E658F /* SetupMockTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3DA067D816B5DB0F44F3462 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06ACF994B76FAE5C0992E797 /* DirectSession.swift in Sources */,
+				52FAA58CF35184135A8069C5 /* DirectVideoContract.swift in Sources */,
+				8B555E74F6A0D02E54000260 /* HTTPSFallback.swift in Sources */,
+				36BD9C6FD730DB91050A2FA6 /* HTTPVideoParser.swift in Sources */,
+				2F38B7CC20F331CD7204422D /* MJPEGParser.swift in Sources */,
+				0B48947AF663C4D59F1B0F65 /* ServerEndpoint.swift in Sources */,
+				4966689DFF2DB062B0174FB0 /* ViewerContinuity.swift in Sources */,
+				FE954E7FBA4EFD6941D8F109 /* VisionAPI.swift in Sources */,
+				38961315674B12602358915B /* VisionState.swift in Sources */,
+				7A5452470269EF9D2AB66FE3 /* VisionTransport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F74EF2A585F832130BD6683B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98CE56DC2C61525CEFC8AF13 /* RelayIntegrationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F99B98BED8F0322F8AA90847 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F071CE4F43576D39250505F4 /* ShortLeaseUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		22D54D23817F162EF019BAEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB25D646612C1A82DF863A2D /* TE0950Vision */;
+			targetProxy = 305F6E016DB0729DEBF4BA4E /* PBXContainerItemProxy */;
+		};
+		5E4A461A3CCCF81C7CA90FE1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB25D646612C1A82DF863A2D /* TE0950Vision */;
+			targetProxy = 4BDCF4E4244FE74E3F72A763 /* PBXContainerItemProxy */;
+		};
+		6EE0F7162EF629EF49350E1E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB25D646612C1A82DF863A2D /* TE0950Vision */;
+			targetProxy = D68602194045FCA1CB0A8392 /* PBXContainerItemProxy */;
+		};
+		7AF260B57A55C8BC4E607CB7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 891B703D0EEFB62E54BE6CCC /* TE0950Core */;
+			targetProxy = 601BE9F69CAA11E66E9ED58C /* PBXContainerItemProxy */;
+		};
+		7FCA05F69F8CE6D20FF34689 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 891B703D0EEFB62E54BE6CCC /* TE0950Core */;
+			targetProxy = C720C6082E389EC29DAA5DA1 /* PBXContainerItemProxy */;
+		};
+		933B0FE94449067A67C8898A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB25D646612C1A82DF863A2D /* TE0950Vision */;
+			targetProxy = 4C58AAE6FFE0AC8831A9A635 /* PBXContainerItemProxy */;
+		};
+		BE3F91608D0AC7AF7701D5CE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB25D646612C1A82DF863A2D /* TE0950Vision */;
+			targetProxy = FAF1985F6611C98625B993D4 /* PBXContainerItemProxy */;
+		};
+		CB93E5434EA58E22B0A1BA96 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB25D646612C1A82DF863A2D /* TE0950Vision */;
+			targetProxy = 1BFEADAFC2F3A81D5079A122 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F27D7470925AF5D6D88D804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950Vision.Core;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		17F71E79658DE841ABC8616D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2BJ8ADN2G9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2FCE1F76221BABFE81EBB760 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950AppTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision";
+			};
+			name = Release;
+		};
+		35E827D75F5AEB489C8651EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TE0950Vision;
+			};
+			name = Debug;
+		};
+		3C1249F7B91E6D4E5214CFB4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = "Config/MockUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950LeaseUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TE0950Vision;
+			};
+			name = Debug;
+		};
+		41845D3EA498630D0B273508 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950RelayTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision";
+			};
+			name = Debug;
+		};
+		45869F3C6661457FBE3269EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 17;
+				INFOPLIST_FILE = "Config/Info-Debug.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950Vision;
+				PRODUCT_NAME = TE0950Vision;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4BCE2644C6ED137F05BC9050 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950MockHarness;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision";
+			};
+			name = Debug;
+		};
+		6A7663F76A6A276FF6F30310 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950MockHarness;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision";
+			};
+			name = Release;
+		};
+		70D6FA02536274DB71B5C5F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = "Config/MockUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950MockUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TE0950Vision;
+			};
+			name = Release;
+		};
+		77177A9151F2C6C31377E22E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TE0950Vision;
+			};
+			name = Release;
+		};
+		78EB72D356909C2B81E85EB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950AppTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision";
+			};
+			name = Debug;
+		};
+		99378ACC0AD7078B297F4070 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 17;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950Vision;
+				PRODUCT_NAME = TE0950Vision;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B7384CC92905D36B00A95383 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950CoreTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C211A5DC18DED0A629319491 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = "Config/MockUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950MockUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TE0950Vision;
+			};
+			name = Debug;
+		};
+		C8340B622B7995459D4A739D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = "Config/MockUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950LeaseUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TE0950Vision;
+			};
+			name = Release;
+		};
+		D81419B41DE0449CDE840871 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950Vision.Core;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		E4389280EFE6B148C6EE5604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950RelayTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision";
+			};
+			name = Release;
+		};
+		F48AD931E6DEE806B6993DEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = uk.private.TE0950CoreTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F984D50FB5B3FC39EEEFAD34 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2BJ8ADN2G9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5C12854831DA7627A4B94E5E /* Build configuration list for PBXProject "TE0950Vision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17F71E79658DE841ABC8616D /* Debug */,
+				F984D50FB5B3FC39EEEFAD34 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		62D4CE66C8CB97A900E3C57C /* Build configuration list for PBXNativeTarget "TE0950Vision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45869F3C6661457FBE3269EF /* Debug */,
+				99378ACC0AD7078B297F4070 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		84C809969AA74AE74C9D1BD7 /* Build configuration list for PBXNativeTarget "TE0950CoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F48AD931E6DEE806B6993DEC /* Debug */,
+				B7384CC92905D36B00A95383 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		89A4AB856CCBC00B6CB96DEC /* Build configuration list for PBXNativeTarget "TE0950Core" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D81419B41DE0449CDE840871 /* Debug */,
+				0F27D7470925AF5D6D88D804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8D2D33679396C6F49D76A380 /* Build configuration list for PBXNativeTarget "TE0950RelayTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				41845D3EA498630D0B273508 /* Debug */,
+				E4389280EFE6B148C6EE5604 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9EB38E99B7C098892F169D4E /* Build configuration list for PBXNativeTarget "TE0950LeaseUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C1249F7B91E6D4E5214CFB4 /* Debug */,
+				C8340B622B7995459D4A739D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0366A560685A24FF81E1873 /* Build configuration list for PBXNativeTarget "TE0950AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78EB72D356909C2B81E85EB5 /* Debug */,
+				2FCE1F76221BABFE81EBB760 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BC3CB46E4C297B24B1E172A5 /* Build configuration list for PBXNativeTarget "TE0950MockHarness" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BCE2644C6ED137F05BC9050 /* Debug */,
+				6A7663F76A6A276FF6F30310 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DEEABF0FF0B90F13D3415A28 /* Build configuration list for PBXNativeTarget "TE0950MockUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C211A5DC18DED0A629319491 /* Debug */,
+				70D6FA02536274DB71B5C5F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F5EBC1FFA8993CF7EC2EE32C /* Build configuration list for PBXNativeTarget "TE0950UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35E827D75F5AEB489C8651EF /* Debug */,
+				77177A9151F2C6C31377E22E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		93DE2A9140053A5A2C2B8324 /* XCRemoteSwiftPackageReference "WebRTC" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stasel/WebRTC.git";
+			requirement = {
+				kind = exactVersion;
+				version = 158.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		79FF1D259DD2E024763FD4AB /* WebRTC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 93DE2A9140053A5A2C2B8324 /* XCRemoteSwiftPackageReference "WebRTC" */;
+			productName = WebRTC;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 41794366A547B1B0781A2826 /* Project object */;
+}

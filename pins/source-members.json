@@ -1,0 +1,496 @@
+{
+  "iOS": [
+    {
+      "path": "Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "bytes": 6232,
+      "sha256": "f0f0b1180d2d33dc32940eac175e5c002ccb2308ef3e4c5b736a48cdfc24e504"
+    },
+    {
+      "path": "Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "bytes": 146,
+      "sha256": "1b2cc6b6e1ad340faeaae5f07d292eb20c7a22c9995ac8795ea6aa604efa491d"
+    },
+    {
+      "path": "Assets.xcassets/Contents.json",
+      "bytes": 43,
+      "sha256": "e8e8ef4b27126d62305af321d12a6e64b866ca0b160f0f83efae90111f0ee576"
+    },
+    {
+      "path": "Config/Info-Debug.plist",
+      "bytes": 1556,
+      "sha256": "ca4978f7cd496b43016cc58fe1ff7526ff4d8d605633114c409469e6e6951588"
+    },
+    {
+      "path": "Config/Info.plist",
+      "bytes": 1349,
+      "sha256": "5ccd51448755ece964e18542f46f6ca495b26283f0f41ed32fe70db3bcb1ad34"
+    },
+    {
+      "path": "Config/MockUITests-Info.plist",
+      "bytes": 647,
+      "sha256": "ddc03562f2c21ebaf856d0a9835753c1e230c82e403e949aecb71652473abb5c"
+    },
+    {
+      "path": "Mock/RelayIntegrationTests.swift",
+      "bytes": 19709,
+      "sha256": "2bb9a0187f1b9e66b00f34dcfe76def45e5c1ebbc75bef7ce802a880fb09f723"
+    },
+    {
+      "path": "Mock/SetupMockTests.swift",
+      "bytes": 1675,
+      "sha256": "4ea98071587e50e5eab16ad0b24aef8a438d2ed238d564fe9db905b66a0f0a54"
+    },
+    {
+      "path": "Mock/ShortLeaseUITests.swift",
+      "bytes": 1786,
+      "sha256": "8fbd134be9a0afbaec4915b8c159ebf78111dff03e5061fcd020533eb2af36e1"
+    },
+    {
+      "path": "Mock/ViewerMockUITests.swift",
+      "bytes": 10357,
+      "sha256": "e6ff25c37dc3343d1aad7ee8fbb93654fab0d5f14c0bc288f8eaa9d9035124f5"
+    },
+    {
+      "path": "Mock/__pycache__/direct_server.cpython-314.pyc",
+      "bytes": 11192,
+      "sha256": "eca78d53db292bbd2ea33dfa13e6e45f11b324fec9b57656f51583d8eb7b86d1"
+    },
+    {
+      "path": "Mock/__pycache__/relay_server.cpython-314.pyc",
+      "bytes": 19691,
+      "sha256": "4ca102f8e52ab10006bcd25355a1a6a1fe8fa0cfb81c4e8734776ccb1cb0aa5d"
+    },
+    {
+      "path": "Mock/__pycache__/server.cpython-313.pyc",
+      "bytes": 14666,
+      "sha256": "562b30e291c307ed96f6187262d340fb14ecb323ad41bda070be57f4f2b7f084"
+    },
+    {
+      "path": "Mock/__pycache__/server.cpython-314.pyc",
+      "bytes": 15240,
+      "sha256": "f2e5f4835e17214c2d103026c72151cc39d2c2ac0a90a1381db1519fd503d648"
+    },
+    {
+      "path": "Mock/direct_server.py",
+      "bytes": 7024,
+      "sha256": "cfae9515e48ca1d060b6b1f5a5c4ab177dfb11fc5579481065a9df4acf3e53ca"
+    },
+    {
+      "path": "Mock/frames/frame0.jpg",
+      "bytes": 38678,
+      "sha256": "93cf7e4bcdcdd01790b8e58837297bf9eba7c644799ca9c9a84d5ba5c1d24132"
+    },
+    {
+      "path": "Mock/frames/frame1.jpg",
+      "bytes": 16535,
+      "sha256": "0a0ef60fb63b7866f74c78a6314489c7e750cbb815d979dfa845c79732a68eea"
+    },
+    {
+      "path": "Mock/frames/frame2.jpg",
+      "bytes": 33964,
+      "sha256": "98a1a3733471d22d12ef8f07103934348028e8fb25c841c84797a79030a07d38"
+    },
+    {
+      "path": "Mock/relay_server.py",
+      "bytes": 10424,
+      "sha256": "c93fa3511032728f1268d7f942bf9e9b60e645563cc2198f043dd983c667a8ee"
+    },
+    {
+      "path": "Mock/server.py",
+      "bytes": 8231,
+      "sha256": "27a4cf0e771bc79c53e7c6d7ca7d93ce56413b45e5bfde91758f59462d1b5e6c"
+    },
+    {
+      "path": "Mock/vendor/__pycache__/gateway_e52fad7.cpython-313.pyc",
+      "bytes": 30535,
+      "sha256": "17001f361bfb134cf3cdd47f7872e5f32876ca1342a4e55d0708a6b8b65e1075"
+    },
+    {
+      "path": "Mock/vendor/gateway_e52fad7.py",
+      "bytes": 16599,
+      "sha256": "5cbdc6717fef1d66903f4950fc38e6876b6fe931f2cda0f3a053309d832d58eb"
+    },
+    {
+      "path": "Mock/verify_direct.py",
+      "bytes": 1524,
+      "sha256": "b7bb98280196b9b2b8b584a08d092f09b11535edfd44091e5f647b298a585259"
+    },
+    {
+      "path": "Mock/verify_transport.py",
+      "bytes": 1951,
+      "sha256": "dc579ea594f80c36e22a7d2b1b06740e8910bd3696f3a73758644914bc898919"
+    },
+    {
+      "path": "Mock/webrtc-requirements.lock",
+      "bytes": 378,
+      "sha256": "de6ae194e027ff90a88823303cbbfbe40641f50ff29166f11e9ee2da753ab232"
+    },
+    {
+      "path": "Mock/webrtc_server.py",
+      "bytes": 6810,
+      "sha256": "15e69f01b209255cc78306327e8901be36da7cab78143434a11ea8c144dc23ba"
+    },
+    {
+      "path": "Package.swift",
+      "bytes": 605,
+      "sha256": "8bd50846abe8e9576f2ecf570cae2e69f1a7bd32f3285386cc8b0bc8f703e8f9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 31669,
+      "sha256": "bd7e72f4607f1da90f49e9f5875a4efb46b9698e3566ce447750ff58d1a5caeb"
+    },
+    {
+      "path": "Sources/App/ConnectionSettings.swift",
+      "bytes": 3873,
+      "sha256": "72bfbf13c68cfa73b4925d5cb010addb78974c36b915eb95932ed4124681dd9d"
+    },
+    {
+      "path": "Sources/App/FrameDecoder.swift",
+      "bytes": 2104,
+      "sha256": "592e286468a7f4ce5ddb26dc194649239be30f42320aaad3c57325b099107d8f"
+    },
+    {
+      "path": "Sources/App/HTTPSRelaySession.swift",
+      "bytes": 4996,
+      "sha256": "91f25996fbd1b4a8dff4323d4fb2003591ce1dc58205c307ed0d843d990e4b66"
+    },
+    {
+      "path": "Sources/App/I420VideoRenderer.swift",
+      "bytes": 2110,
+      "sha256": "72ff0ec28db5aa10f4609e36b636a10a9bee85c28a995e5af70773fa5d517097"
+    },
+    {
+      "path": "Sources/App/KeychainStore.swift",
+      "bytes": 2363,
+      "sha256": "275b986600dc9bf60c59f15d863711f1905935dfd47f76390e1265339dc99133"
+    },
+    {
+      "path": "Sources/App/PrivateDiagnostics.swift",
+      "bytes": 3163,
+      "sha256": "83113bd2d5362a9c25ffab01f9a797db34a20a02cf2020e40b6648d836d4f83c"
+    },
+    {
+      "path": "Sources/App/RouteIdentity.swift",
+      "bytes": 2234,
+      "sha256": "3c986624784dc209beceae18f887e0e93ce6f56ebe344709d20b26a8e4c204af"
+    },
+    {
+      "path": "Sources/App/TE0950VisionApp.swift",
+      "bytes": 617,
+      "sha256": "5421e2c09e175de8b6acf47052e05bfe2f4ff02ac0a218c69054c5fd0f77fb7d"
+    },
+    {
+      "path": "Sources/App/ViewerModel.swift",
+      "bytes": 26955,
+      "sha256": "1dbe234e638423c8d331e3b8db028c23e29e32506d521ec263f57bf192471d1c"
+    },
+    {
+      "path": "Sources/App/ViewerScreen.swift",
+      "bytes": 12472,
+      "sha256": "425a7456e8b93a9168740b9c9c451ff868433a5e11be65ea19e7764029bbb803"
+    },
+    {
+      "path": "Sources/App/WebRTCPeer.swift",
+      "bytes": 16903,
+      "sha256": "02015e371700340f2c4346f0de94f40a3e01b2ac0a4729d9030e5c5207b649a7"
+    },
+    {
+      "path": "Sources/Core/DirectSession.swift",
+      "bytes": 8382,
+      "sha256": "c68af3b7b54b60635f544531f72bf9c347aa00a8f5080893fe7736ed5457bfac"
+    },
+    {
+      "path": "Sources/Core/DirectVideoContract.swift",
+      "bytes": 12341,
+      "sha256": "0787c5453f68ce73dfef0bb6041bc91641d4e4550e6ff882d924e61d8233d36a"
+    },
+    {
+      "path": "Sources/Core/HTTPSFallback.swift",
+      "bytes": 9201,
+      "sha256": "f546d1ed5cfb21efce2e833f1c83cac04d08373c039ce415c1d7b2973f6b9442"
+    },
+    {
+      "path": "Sources/Core/HTTPVideoParser.swift",
+      "bytes": 6103,
+      "sha256": "2dcb49b0ca8104f4e68c229ba1db033e94766d3dd7b0ce4ffc0dc72d8f637ed6"
+    },
+    {
+      "path": "Sources/Core/MJPEGParser.swift",
+      "bytes": 9901,
+      "sha256": "f28ea4ddea612aeb8d7af15bbe78bdd9f93f54ea0e2a994cc42f69f9b2a01728"
+    },
+    {
+      "path": "Sources/Core/ServerEndpoint.swift",
+      "bytes": 2010,
+      "sha256": "980846e3d9a74859d189579c4d357cfe871b2e234c77d3679921dac1af97034a"
+    },
+    {
+      "path": "Sources/Core/ViewerContinuity.swift",
+      "bytes": 1412,
+      "sha256": "2674fdab7df4a2ed41efd75eb2cf5c22f007264e9c6793c1c086210e24ce3806"
+    },
+    {
+      "path": "Sources/Core/VisionAPI.swift",
+      "bytes": 10496,
+      "sha256": "f50098d690a0704650dbb12052b3f9084927e2520556d5d9ba7d00d52237ceb3"
+    },
+    {
+      "path": "Sources/Core/VisionState.swift",
+      "bytes": 2677,
+      "sha256": "3ed22d1168ec0cc18829fbae7e0272ae70e387af9133fbca59f9d41f63282dee"
+    },
+    {
+      "path": "Sources/Core/VisionTransport.swift",
+      "bytes": 10691,
+      "sha256": "2a8545abc404b7b56906b5a43f7702c222af7b67207df7b0103b7ff477bcddfa"
+    },
+    {
+      "path": "TE0950Vision.xcodeproj/project.pbxproj",
+      "bytes": 55908,
+      "sha256": "3542cac39b858e0da974031c02f1887ba37ccb3b7b7cead96dff3fdf3caba193"
+    },
+    {
+      "path": "TE0950Vision.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "bytes": 135,
+      "sha256": "7f3b00b5c3fdb45242d7b87e1e5c4e25d1fa8129a16c94295ecc4e8ea2235c5f"
+    },
+    {
+      "path": "TE0950Vision.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "bytes": 382,
+      "sha256": "a3bfcbcbcfe627015aed49559dd57a87e283c3cb11a5d65d49f1f30ba50ba8ba"
+    },
+    {
+      "path": "TE0950Vision.xcodeproj/xcshareddata/xcschemes/TE0950LeaseHarness.xcscheme",
+      "bytes": 4366,
+      "sha256": "babb1d74af614e2a7a99ded1c7fce171e9e9ca58bc527e75c3b2f268f1304831"
+    },
+    {
+      "path": "TE0950Vision.xcodeproj/xcshareddata/xcschemes/TE0950MockHarness.xcscheme",
+      "bytes": 4364,
+      "sha256": "5223a57005d60cfb049b1c2256724c77d3b611d0004e0a868be575f53d05a7c3"
+    },
+    {
+      "path": "TE0950Vision.xcodeproj/xcshareddata/xcschemes/TE0950RelayHarness.xcscheme",
+      "bytes": 3883,
+      "sha256": "b8ac27edefd1d1332c4d1c3e5bce2070dbdea32be9cac149e553ea3e1b6bcd3a"
+    },
+    {
+      "path": "TE0950Vision.xcodeproj/xcshareddata/xcschemes/TE0950Vision.xcscheme",
+      "bytes": 4859,
+      "sha256": "a2e99be4afa5f98a28b2112b8c3728f9a9d9111b9f7bbb0b312f57491669420d"
+    },
+    {
+      "path": "Tests/AppTests/AppTests.swift",
+      "bytes": 15132,
+      "sha256": "7c7225e09b9ac2f1b93b683159276ca80e7cf066c9d7e631e99582abefdb60b5"
+    },
+    {
+      "path": "Tests/AppTests/I420VideoRendererTests.swift",
+      "bytes": 5649,
+      "sha256": "4408c94175aa07185bd3fd18127b2bdff83647c4a94a32ba3b2c5d9b04a1563a"
+    },
+    {
+      "path": "Tests/AppTests/NativeMediaTests.swift",
+      "bytes": 5707,
+      "sha256": "933e2324666d9dba7c1eb3ce2feff28d9aad25bb91db0d87c514f7fd34864a9a"
+    },
+    {
+      "path": "Tests/CoreTests/DirectVideoTests.swift",
+      "bytes": 18584,
+      "sha256": "32372fe7fcac0ff66b9dd59c0dbcd7a1720ce4163971bf89e6efa7c6062b5189"
+    },
+    {
+      "path": "Tests/CoreTests/HTTPSFallbackTests.swift",
+      "bytes": 15231,
+      "sha256": "1f22a59985b5b774ec8e44f8ae9dcb3ad52cc22b68ca0edc474814a40070184b"
+    },
+    {
+      "path": "Tests/CoreTests/HTTPVideoParserTests.swift",
+      "bytes": 5569,
+      "sha256": "8e444449f283ec0703ae5fd75ff9c240f54d45774e21112a966c41cccf28beb3"
+    },
+    {
+      "path": "Tests/CoreTests/MJPEGParserTests.swift",
+      "bytes": 4743,
+      "sha256": "f0a791c8b4eab3f9f5197a710c5dbe0a53d57f96a00db0559c45b4493c0a0e05"
+    },
+    {
+      "path": "Tests/CoreTests/StateAndSecurityTests.swift",
+      "bytes": 5396,
+      "sha256": "77b6262c08b9156d527eb4296eb0f6badbc7ba59c34267c0022e7234f2e49621"
+    },
+    {
+      "path": "Tests/CoreTests/ViewerContinuityTests.swift",
+      "bytes": 8339,
+      "sha256": "ce861c05d9ee79e03766a18d6961be3cd9c17e1e4ae92d1cd8016920063654ea"
+    },
+    {
+      "path": "Tests/DirectProbe/main.swift",
+      "bytes": 4438,
+      "sha256": "9b2bbed09eaf3d31b53f607ed4c03c6cefbedf0c9658f80edd750b91324d11bb"
+    },
+    {
+      "path": "Tests/Probe/main.swift",
+      "bytes": 7979,
+      "sha256": "0a2f2d4629320edab7ec5d56cc8ec8dcba4856afcb269be5a7a4adc58b0de645"
+    },
+    {
+      "path": "Tests/UITests/ViewerUITests.swift",
+      "bytes": 2194,
+      "sha256": "27c102d29fb8c9635b0db4d16b6fe2191b51e204cc2bc70943be39fc3ba08049"
+    },
+    {
+      "path": "ThirdParty/WebRTC-LICENSE.md",
+      "bytes": 2992,
+      "sha256": "843529896bae499c92af3ecade86855128f930334ba97530695ccecef56e966d"
+    },
+    {
+      "path": "project.yml",
+      "bytes": 3762,
+      "sha256": "fa6b3adda402e3eeee37dc255bf22f35f626747a27cc36bd6696edec7ad43e05"
+    }
+  ],
+  "macOS": [
+    {
+      "path": "README.md",
+      "bytes": 6660,
+      "sha256": "29ab3e3585c8b1b3e9fda70f71d5ea8e9485e9f0776018f39aaea064f94dbfa0"
+    },
+    {
+      "path": "Package.swift",
+      "bytes": 470,
+      "sha256": "ca6dc06f2e3ca2a199740013b4732aa2dbf0f92cc1beba8dbf7a6dfde951742f"
+    },
+    {
+      "path": "Tests/ReferenceRelay.py",
+      "bytes": 29409,
+      "sha256": "6491a81015c33db37d4085e6fd1e55719b7c19b05256b69891a42e80722f0db5"
+    },
+    {
+      "path": "Tests/relay_fixture.py",
+      "bytes": 522,
+      "sha256": "89c6e07fe6fb1984406e449b70f2a0953f880de93c6206d03d1356491009d722"
+    },
+    {
+      "path": "script/toolchain.sh",
+      "bytes": 318,
+      "sha256": "31a01df398af6d5deb3237966fd0074a2e13cdb0d116a040bf1bab9a9b7837bf"
+    },
+    {
+      "path": "script/test.sh",
+      "bytes": 464,
+      "sha256": "63b8b3acceb48b19d0bd1ca32abf68f43496eb8fc9166b2a7a509e9ca4c13c62"
+    },
+    {
+      "path": "script/build_and_run.sh",
+      "bytes": 1815,
+      "sha256": "89ff467bf6bf80b5a4a608c64a82154c976fdde04debe21ae04b634312b639ab"
+    },
+    {
+      "path": "Reference/API.md",
+      "bytes": 10454,
+      "sha256": "20d56b35cfd46cd9145ec3a466dc8a4b73fd86349af22d15812c6395064a5a44"
+    },
+    {
+      "path": "Reference/MAC_HANDOFF.md",
+      "bytes": 6039,
+      "sha256": "d77d73a5dde748efde9f1104cf4d2b4ba13f1edb19b83c0ab9e95aba335ebd3c"
+    },
+    {
+      "path": "Sources/VersalCore/APIClient.swift",
+      "bytes": 8346,
+      "sha256": "834f3cf41b3269a9fb01f439483558791984300d4814baf0d89ae188bda4a3af"
+    },
+    {
+      "path": "Sources/VersalCore/Models.swift",
+      "bytes": 5736,
+      "sha256": "517a4db0dacb712a988711d3adb21364bf4a9f4b880aba5ba66d0b3b1662b0e4"
+    },
+    {
+      "path": "Sources/VersalCore/SSEParser.swift",
+      "bytes": 1239,
+      "sha256": "5881d91d304afde2243d1c8a379aa24c161a08189405dddfb94460a83be17d1e"
+    },
+    {
+      "path": "Sources/VersalChat/App/VersalChatApp.swift",
+      "bytes": 1258,
+      "sha256": "d804c64484652c2fb69a9cd5f5fa88f8044bcd3672860786a1bc8402d0aab268"
+    },
+    {
+      "path": "Sources/VersalChat/Stores/LocalState.swift",
+      "bytes": 1028,
+      "sha256": "6b9c6c714b6c09dab3f32c733437c8d81e7c26d3932c2e26706f5d09ad20e8f9"
+    },
+    {
+      "path": "Sources/VersalChat/Stores/ChatStore.swift",
+      "bytes": 11771,
+      "sha256": "b26d476a5b516ec6853a27c182c59fd4b400bcd7db7e202cffaf24f3dad85e85"
+    },
+    {
+      "path": "Sources/VersalChat/Stores/ObservationLog.swift",
+      "bytes": 1676,
+      "sha256": "4e2efbada9c8562f7dec5c91184923303d49b422fe9b72ed095dc6a8384ff5a7"
+    },
+    {
+      "path": "Sources/VersalChat/Views/SettingsView.swift",
+      "bytes": 2040,
+      "sha256": "2a260edd51bd37f391c4eed9e71b2c2ffc40f72b969c59e0fa845e8bd28c9015"
+    },
+    {
+      "path": "Sources/VersalChat/Views/DeviceView.swift",
+      "bytes": 2650,
+      "sha256": "1408808ab3cf3bc316164cb47ed06ecfd12ee652d29c9978f79f07e2a950f9b7"
+    },
+    {
+      "path": "Sources/VersalChat/Views/ChatView.swift",
+      "bytes": 4202,
+      "sha256": "170c651f881362fcf8b62e65f6f72baf72d54273073426bcdada6fc879b94535"
+    },
+    {
+      "path": "Sources/VersalChat/Views/ContentView.swift",
+      "bytes": 1565,
+      "sha256": "75cc64904623bb3c5bc1db519853e077ffaa0bc9da97d717c1153b892bf540fd"
+    },
+    {
+      "path": "Sources/VersalChat/Services/ConnectionDiagnostics.swift",
+      "bytes": 488,
+      "sha256": "1d5eac5beecc07ea681a2936960f92e7e63595c8493ab8475b6d53de8828dde8"
+    },
+    {
+      "path": "Sources/VersalChat/Services/Keychain.swift",
+      "bytes": 1678,
+      "sha256": "d6e49bb601992a490b15b4a5e10f252c68e56584f868798496d806bb07a0923f"
+    },
+    {
+      "path": ".codex/environments/environment.toml",
+      "bytes": 129,
+      "sha256": "d62bced1e4fe8cd3ec39a21a50c6e7829f978f03b67e0f03aa9c182120049814"
+    },
+    {
+      "path": "Tests/VersalCoreTests/RelayIntegrationTests.swift",
+      "bytes": 7009,
+      "sha256": "039f39f44467441048491fc1cfc580f3b984cc37b8ba06d0542d5748deeacb55"
+    },
+    {
+      "path": "Tests/VersalCoreTests/ProtocolTests.swift",
+      "bytes": 4978,
+      "sha256": "a737766d433490c6c03eac60a500091f5bfc56a32087cc601b9bbd2ef94a8707"
+    },
+    {
+      "path": "Tests/VersalCoreTests/ConnectionErrorTests.swift",
+      "bytes": 2094,
+      "sha256": "f825ba918fd39a674a43f0f87c39d60df75faae6275f7c9a04c222faf4e777fb"
+    },
+    {
+      "path": "Tests/VersalAppTests/LocalStorageTests.swift",
+      "bytes": 1591,
+      "sha256": "879e3942689ddd974126189e3ac28fe971ce10c396fbfe27efc92cf19d66a6ea"
+    },
+    {
+      "path": "Tests/VersalCoreTests/Fixtures/fixtures.json",
+      "bytes": 1356,
+      "sha256": "ec7ba64fcb69d81484fa71a26af85f9f87a2dd818efbffa8e63b7309648fe1b3"
+    }
+  ]
+}

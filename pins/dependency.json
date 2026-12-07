@@ -1,0 +1,9 @@
+{
+  "identity": "webrtc",
+  "version": "158.0.0",
+  "revision": "3b7fca3bf68209386d7c9818235bd178281f90af",
+  "upstream_archive_checksum": "dd26ba28fb9c8dbc82f4be3085e8d112a4e2a4e654e1786a9977a748c24c4912",
+  "offline_cache_members": 460,
+  "portable_workspace_state": "__OFFLINE_CACHE__ is rebased only in a restored cache copy; original source/Package.resolved is unchanged",
+  "Mac_external_dependencies": []
+}

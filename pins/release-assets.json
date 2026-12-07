@@ -1,0 +1,2907 @@
+[
+  {
+    "name": "TE0950Vision-1.0-build17-final-device.zip",
+    "bytes": 6514715,
+    "sha256": "83017f520e6c790d90c72a8d8a7c08798caf6d5c53a46f60504cb63c05e019ee",
+    "members": [
+      {
+        "path": "TE0950Vision.app/_CodeSignature/CodeResources",
+        "bytes": 4719,
+        "sha256": "916b3c8cda61eb700aef1b25b4eb2fa8340d289060b1e9531bf35c6763d3e650"
+      },
+      {
+        "path": "TE0950Vision.app/AppIcon60x60@2x.png",
+        "bytes": 2527,
+        "sha256": "6f351236af23ce771e144ee97f04f492c25b038ceea83f2be448b16bf68269fa"
+      },
+      {
+        "path": "TE0950Vision.app/Assets.car",
+        "bytes": 40664,
+        "sha256": "4e929e0351209088fbada9b820a98ebcb546b8f92eb5711470840111348cc76f"
+      },
+      {
+        "path": "TE0950Vision.app/AppIcon76x76@2x~ipad.png",
+        "bytes": 2796,
+        "sha256": "deeabdad2c978819e9c08ed38de4e1d3b9b5f11b7ea0f398d8378dc84fa0f8ec"
+      },
+      {
+        "path": "TE0950Vision.app/TE0950Vision",
+        "bytes": 1534016,
+        "sha256": "83b947b74f9e6fe206b56f4e856ac99ba8f36bd949b5e57050cbaa3a6b6a5967"
+      },
+      {
+        "path": "TE0950Vision.app/Frameworks/WebRTC.framework/_CodeSignature/CodeResources",
+        "bytes": 2034,
+        "sha256": "203f4dbc05182707a24542a69344c8cccf726a483c8c6ebb419c6d067efddac3"
+      },
+      {
+        "path": "TE0950Vision.app/Frameworks/WebRTC.framework/PrivacyInfo.xcprivacy",
+        "bytes": 845,
+        "sha256": "eb9337f2dee5992f74ae2b10f78f526d3eec1da8cfde029131081c0b18579614"
+      },
+      {
+        "path": "TE0950Vision.app/Frameworks/WebRTC.framework/WebRTC",
+        "bytes": 12588880,
+        "sha256": "6b868643df411c39adaf5a47559080be279ea26964b58d9c156de1c98efb8417"
+      },
+      {
+        "path": "TE0950Vision.app/Frameworks/WebRTC.framework/Info.plist",
+        "bytes": 751,
+        "sha256": "4b253c3cd05c7c164affa7480aa266b1dda8f12ae5c9fcdb913c5039af6b5963"
+      },
+      {
+        "path": "TE0950Vision.app/Frameworks/TE0950Core.framework/_CodeSignature/CodeResources",
+        "bytes": 1798,
+        "sha256": "6f92e24d81c92ba1d294bdf26677667b8bb3e9898aff5714c3630b9ed5c8ebad"
+      },
+      {
+        "path": "TE0950Vision.app/Frameworks/TE0950Core.framework/TE0950Core",
+        "bytes": 1024832,
+        "sha256": "528ef75808b733ffebcf8edb0cd3572382d4771a51d60dc010374bded7c567ce"
+      },
+      {
+        "path": "TE0950Vision.app/Frameworks/TE0950Core.framework/Info.plist",
+        "bytes": 723,
+        "sha256": "2dfb1d051780de158a7b2e5a48aa8ef2f9bfd42946f92aacdf437e3cf4801ee4"
+      },
+      {
+        "path": "TE0950Vision.app/embedded.mobileprovision",
+        "bytes": 12209,
+        "sha256": "a6fbb234c6048354981c62388a0a05b9e41c5eaf5d9cf7748135ee5d11a372be"
+      },
+      {
+        "path": "TE0950Vision.app/Info.plist",
+        "bytes": 1412,
+        "sha256": "7d33d952c4dcba7857b9c4fa138569c53cbf030b7c3a14227116157de8c1d680"
+      },
+      {
+        "path": "TE0950Vision.app/PkgInfo",
+        "bytes": 8,
+        "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0"
+      }
+    ]
+  },
+  {
+    "name": "TE0950Vision-1.0-build17-final-source.zip",
+    "bytes": 214894,
+    "sha256": "3ee48210c959ca5a1f4b918c63fb7bbe2d379f7d53c07af1ef0496a998ca3361",
+    "members": [
+      {
+        "path": "Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+        "bytes": 6232,
+        "sha256": "f0f0b1180d2d33dc32940eac175e5c002ccb2308ef3e4c5b736a48cdfc24e504"
+      },
+      {
+        "path": "Assets.xcassets/AppIcon.appiconset/Contents.json",
+        "bytes": 146,
+        "sha256": "1b2cc6b6e1ad340faeaae5f07d292eb20c7a22c9995ac8795ea6aa604efa491d"
+      },
+      {
+        "path": "Assets.xcassets/Contents.json",
+        "bytes": 43,
+        "sha256": "e8e8ef4b27126d62305af321d12a6e64b866ca0b160f0f83efae90111f0ee576"
+      },
+      {
+        "path": "Config/Info-Debug.plist",
+        "bytes": 1556,
+        "sha256": "ca4978f7cd496b43016cc58fe1ff7526ff4d8d605633114c409469e6e6951588"
+      },
+      {
+        "path": "Config/Info.plist",
+        "bytes": 1349,
+        "sha256": "5ccd51448755ece964e18542f46f6ca495b26283f0f41ed32fe70db3bcb1ad34"
+      },
+      {
+        "path": "Config/MockUITests-Info.plist",
+        "bytes": 647,
+        "sha256": "ddc03562f2c21ebaf856d0a9835753c1e230c82e403e949aecb71652473abb5c"
+      },
+      {
+        "path": "Mock/RelayIntegrationTests.swift",
+        "bytes": 19709,
+        "sha256": "2bb9a0187f1b9e66b00f34dcfe76def45e5c1ebbc75bef7ce802a880fb09f723"
+      },
+      {
+        "path": "Mock/SetupMockTests.swift",
+        "bytes": 1675,
+        "sha256": "4ea98071587e50e5eab16ad0b24aef8a438d2ed238d564fe9db905b66a0f0a54"
+      },
+      {
+        "path": "Mock/ShortLeaseUITests.swift",
+        "bytes": 1786,
+        "sha256": "8fbd134be9a0afbaec4915b8c159ebf78111dff03e5061fcd020533eb2af36e1"
+      },
+      {
+        "path": "Mock/ViewerMockUITests.swift",
+        "bytes": 10357,
+        "sha256": "e6ff25c37dc3343d1aad7ee8fbb93654fab0d5f14c0bc288f8eaa9d9035124f5"
+      },
+      {
+        "path": "Mock/__pycache__/direct_server.cpython-314.pyc",
+        "bytes": 11192,
+        "sha256": "eca78d53db292bbd2ea33dfa13e6e45f11b324fec9b57656f51583d8eb7b86d1"
+      },
+      {
+        "path": "Mock/__pycache__/relay_server.cpython-314.pyc",
+        "bytes": 19691,
+        "sha256": "4ca102f8e52ab10006bcd25355a1a6a1fe8fa0cfb81c4e8734776ccb1cb0aa5d"
+      },
+      {
+        "path": "Mock/__pycache__/server.cpython-313.pyc",
+        "bytes": 14666,
+        "sha256": "562b30e291c307ed96f6187262d340fb14ecb323ad41bda070be57f4f2b7f084"
+      },
+      {
+        "path": "Mock/__pycache__/server.cpython-314.pyc",
+        "bytes": 15240,
+        "sha256": "f2e5f4835e17214c2d103026c72151cc39d2c2ac0a90a1381db1519fd503d648"
+      },
+      {
+        "path": "Mock/direct_server.py",
+        "bytes": 7024,
+        "sha256": "cfae9515e48ca1d060b6b1f5a5c4ab177dfb11fc5579481065a9df4acf3e53ca"
+      },
+      {
+        "path": "Mock/frames/frame0.jpg",
+        "bytes": 38678,
+        "sha256": "93cf7e4bcdcdd01790b8e58837297bf9eba7c644799ca9c9a84d5ba5c1d24132"
+      },
+      {
+        "path": "Mock/frames/frame1.jpg",
+        "bytes": 16535,
+        "sha256": "0a0ef60fb63b7866f74c78a6314489c7e750cbb815d979dfa845c79732a68eea"
+      },
+      {
+        "path": "Mock/frames/frame2.jpg",
+        "bytes": 33964,
+        "sha256": "98a1a3733471d22d12ef8f07103934348028e8fb25c841c84797a79030a07d38"
+      },
+      {
+        "path": "Mock/relay_server.py",
+        "bytes": 10424,
+        "sha256": "c93fa3511032728f1268d7f942bf9e9b60e645563cc2198f043dd983c667a8ee"
+      },
+      {
+        "path": "Mock/server.py",
+        "bytes": 8231,
+        "sha256": "27a4cf0e771bc79c53e7c6d7ca7d93ce56413b45e5bfde91758f59462d1b5e6c"
+      },
+      {
+        "path": "Mock/vendor/__pycache__/gateway_e52fad7.cpython-313.pyc",
+        "bytes": 30535,
+        "sha256": "17001f361bfb134cf3cdd47f7872e5f32876ca1342a4e55d0708a6b8b65e1075"
+      },
+      {
+        "path": "Mock/vendor/gateway_e52fad7.py",
+        "bytes": 16599,
+        "sha256": "5cbdc6717fef1d66903f4950fc38e6876b6fe931f2cda0f3a053309d832d58eb"
+      },
+      {
+        "path": "Mock/verify_direct.py",
+        "bytes": 1524,
+        "sha256": "b7bb98280196b9b2b8b584a08d092f09b11535edfd44091e5f647b298a585259"
+      },
+      {
+        "path": "Mock/verify_transport.py",
+        "bytes": 1951,
+        "sha256": "dc579ea594f80c36e22a7d2b1b06740e8910bd3696f3a73758644914bc898919"
+      },
+      {
+        "path": "Mock/webrtc-requirements.lock",
+        "bytes": 378,
+        "sha256": "de6ae194e027ff90a88823303cbbfbe40641f50ff29166f11e9ee2da753ab232"
+      },
+      {
+        "path": "Mock/webrtc_server.py",
+        "bytes": 6810,
+        "sha256": "15e69f01b209255cc78306327e8901be36da7cab78143434a11ea8c144dc23ba"
+      },
+      {
+        "path": "Package.swift",
+        "bytes": 605,
+        "sha256": "8bd50846abe8e9576f2ecf570cae2e69f1a7bd32f3285386cc8b0bc8f703e8f9"
+      },
+      {
+        "path": "README.md",
+        "bytes": 31669,
+        "sha256": "bd7e72f4607f1da90f49e9f5875a4efb46b9698e3566ce447750ff58d1a5caeb"
+      },
+      {
+        "path": "Sources/App/ConnectionSettings.swift",
+        "bytes": 3873,
+        "sha256": "72bfbf13c68cfa73b4925d5cb010addb78974c36b915eb95932ed4124681dd9d"
+      },
+      {
+        "path": "Sources/App/FrameDecoder.swift",
+        "bytes": 2104,
+        "sha256": "592e286468a7f4ce5ddb26dc194649239be30f42320aaad3c57325b099107d8f"
+      },
+      {
+        "path": "Sources/App/HTTPSRelaySession.swift",
+        "bytes": 4996,
+        "sha256": "91f25996fbd1b4a8dff4323d4fb2003591ce1dc58205c307ed0d843d990e4b66"
+      },
+      {
+        "path": "Sources/App/I420VideoRenderer.swift",
+        "bytes": 2110,
+        "sha256": "72ff0ec28db5aa10f4609e36b636a10a9bee85c28a995e5af70773fa5d517097"
+      },
+      {
+        "path": "Sources/App/KeychainStore.swift",
+        "bytes": 2363,
+        "sha256": "275b986600dc9bf60c59f15d863711f1905935dfd47f76390e1265339dc99133"
+      },
+      {
+        "path": "Sources/App/PrivateDiagnostics.swift",
+        "bytes": 3163,
+        "sha256": "83113bd2d5362a9c25ffab01f9a797db34a20a02cf2020e40b6648d836d4f83c"
+      },
+      {
+        "path": "Sources/App/RouteIdentity.swift",
+        "bytes": 2234,
+        "sha256": "3c986624784dc209beceae18f887e0e93ce6f56ebe344709d20b26a8e4c204af"
+      },
+      {
+        "path": "Sources/App/TE0950VisionApp.swift",
+        "bytes": 617,
+        "sha256": "5421e2c09e175de8b6acf47052e05bfe2f4ff02ac0a218c69054c5fd0f77fb7d"
+      },
+      {
+        "path": "Sources/App/ViewerModel.swift",
+        "bytes": 26955,
+        "sha256": "1dbe234e638423c8d331e3b8db028c23e29e32506d521ec263f57bf192471d1c"
+      },
+      {
+        "path": "Sources/App/ViewerScreen.swift",
+        "bytes": 12472,
+        "sha256": "425a7456e8b93a9168740b9c9c451ff868433a5e11be65ea19e7764029bbb803"
+      },
+      {
+        "path": "Sources/App/WebRTCPeer.swift",
+        "bytes": 16903,
+        "sha256": "02015e371700340f2c4346f0de94f40a3e01b2ac0a4729d9030e5c5207b649a7"
+      },
+      {
+        "path": "Sources/Core/DirectSession.swift",
+        "bytes": 8382,
+        "sha256": "c68af3b7b54b60635f544531f72bf9c347aa00a8f5080893fe7736ed5457bfac"
+      },
+      {
+        "path": "Sources/Core/DirectVideoContract.swift",
+        "bytes": 12341,
+        "sha256": "0787c5453f68ce73dfef0bb6041bc91641d4e4550e6ff882d924e61d8233d36a"
+      },
+      {
+        "path": "Sources/Core/HTTPSFallback.swift",
+        "bytes": 9201,
+        "sha256": "f546d1ed5cfb21efce2e833f1c83cac04d08373c039ce415c1d7b2973f6b9442"
+      },
+      {
+        "path": "Sources/Core/HTTPVideoParser.swift",
+        "bytes": 6103,
+        "sha256": "2dcb49b0ca8104f4e68c229ba1db033e94766d3dd7b0ce4ffc0dc72d8f637ed6"
+      },
+      {
+        "path": "Sources/Core/MJPEGParser.swift",
+        "bytes": 9901,
+        "sha256": "f28ea4ddea612aeb8d7af15bbe78bdd9f93f54ea0e2a994cc42f69f9b2a01728"
+      },
+      {
+        "path": "Sources/Core/ServerEndpoint.swift",
+        "bytes": 2010,
+        "sha256": "980846e3d9a74859d189579c4d357cfe871b2e234c77d3679921dac1af97034a"
+      },
+      {
+        "path": "Sources/Core/ViewerContinuity.swift",
+        "bytes": 1412,
+        "sha256": "2674fdab7df4a2ed41efd75eb2cf5c22f007264e9c6793c1c086210e24ce3806"
+      },
+      {
+        "path": "Sources/Core/VisionAPI.swift",
+        "bytes": 10496,
+        "sha256": "f50098d690a0704650dbb12052b3f9084927e2520556d5d9ba7d00d52237ceb3"
+      },
+      {
+        "path": "Sources/Core/VisionState.swift",
+        "bytes": 2677,
+        "sha256": "3ed22d1168ec0cc18829fbae7e0272ae70e387af9133fbca59f9d41f63282dee"
+      },
+      {
+        "path": "Sources/Core/VisionTransport.swift",
+        "bytes": 10691,
+        "sha256": "2a8545abc404b7b56906b5a43f7702c222af7b67207df7b0103b7ff477bcddfa"
+      },
+      {
+        "path": "TE0950Vision.xcodeproj/project.pbxproj",
+        "bytes": 55908,
+        "sha256": "3542cac39b858e0da974031c02f1887ba37ccb3b7b7cead96dff3fdf3caba193"
+      },
+      {
+        "path": "TE0950Vision.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+        "bytes": 135,
+        "sha256": "7f3b00b5c3fdb45242d7b87e1e5c4e25d1fa8129a16c94295ecc4e8ea2235c5f"
+      },
+      {
+        "path": "TE0950Vision.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+        "bytes": 382,
+        "sha256": "a3bfcbcbcfe627015aed49559dd57a87e283c3cb11a5d65d49f1f30ba50ba8ba"
+      },
+      {
+        "path": "TE0950Vision.xcodeproj/xcshareddata/xcschemes/TE0950LeaseHarness.xcscheme",
+        "bytes": 4366,
+        "sha256": "babb1d74af614e2a7a99ded1c7fce171e9e9ca58bc527e75c3b2f268f1304831"
+      },
+      {
+        "path": "TE0950Vision.xcodeproj/xcshareddata/xcschemes/TE0950MockHarness.xcscheme",
+        "bytes": 4364,
+        "sha256": "5223a57005d60cfb049b1c2256724c77d3b611d0004e0a868be575f53d05a7c3"
+      },
+      {
+        "path": "TE0950Vision.xcodeproj/xcshareddata/xcschemes/TE0950RelayHarness.xcscheme",
+        "bytes": 3883,
+        "sha256": "b8ac27edefd1d1332c4d1c3e5bce2070dbdea32be9cac149e553ea3e1b6bcd3a"
+      },
+      {
+        "path": "TE0950Vision.xcodeproj/xcshareddata/xcschemes/TE0950Vision.xcscheme",
+        "bytes": 4859,
+        "sha256": "a2e99be4afa5f98a28b2112b8c3728f9a9d9111b9f7bbb0b312f57491669420d"
+      },
+      {
+        "path": "Tests/AppTests/AppTests.swift",
+        "bytes": 15132,
+        "sha256": "7c7225e09b9ac2f1b93b683159276ca80e7cf066c9d7e631e99582abefdb60b5"
+      },
+      {
+        "path": "Tests/AppTests/I420VideoRendererTests.swift",
+        "bytes": 5649,
+        "sha256": "4408c94175aa07185bd3fd18127b2bdff83647c4a94a32ba3b2c5d9b04a1563a"
+      },
+      {
+        "path": "Tests/AppTests/NativeMediaTests.swift",
+        "bytes": 5707,
+        "sha256": "933e2324666d9dba7c1eb3ce2feff28d9aad25bb91db0d87c514f7fd34864a9a"
+      },
+      {
+        "path": "Tests/CoreTests/DirectVideoTests.swift",
+        "bytes": 18584,
+        "sha256": "32372fe7fcac0ff66b9dd59c0dbcd7a1720ce4163971bf89e6efa7c6062b5189"
+      },
+      {
+        "path": "Tests/CoreTests/HTTPSFallbackTests.swift",
+        "bytes": 15231,
+        "sha256": "1f22a59985b5b774ec8e44f8ae9dcb3ad52cc22b68ca0edc474814a40070184b"
+      },
+      {
+        "path": "Tests/CoreTests/HTTPVideoParserTests.swift",
+        "bytes": 5569,
+        "sha256": "8e444449f283ec0703ae5fd75ff9c240f54d45774e21112a966c41cccf28beb3"
+      },
+      {
+        "path": "Tests/CoreTests/MJPEGParserTests.swift",
+        "bytes": 4743,
+        "sha256": "f0a791c8b4eab3f9f5197a710c5dbe0a53d57f96a00db0559c45b4493c0a0e05"
+      },
+      {
+        "path": "Tests/CoreTests/StateAndSecurityTests.swift",
+        "bytes": 5396,
+        "sha256": "77b6262c08b9156d527eb4296eb0f6badbc7ba59c34267c0022e7234f2e49621"
+      },
+      {
+        "path": "Tests/CoreTests/ViewerContinuityTests.swift",
+        "bytes": 8339,
+        "sha256": "ce861c05d9ee79e03766a18d6961be3cd9c17e1e4ae92d1cd8016920063654ea"
+      },
+      {
+        "path": "Tests/DirectProbe/main.swift",
+        "bytes": 4438,
+        "sha256": "9b2bbed09eaf3d31b53f607ed4c03c6cefbedf0c9658f80edd750b91324d11bb"
+      },
+      {
+        "path": "Tests/Probe/main.swift",
+        "bytes": 7979,
+        "sha256": "0a2f2d4629320edab7ec5d56cc8ec8dcba4856afcb269be5a7a4adc58b0de645"
+      },
+      {
+        "path": "Tests/UITests/ViewerUITests.swift",
+        "bytes": 2194,
+        "sha256": "27c102d29fb8c9635b0db4d16b6fe2191b51e204cc2bc70943be39fc3ba08049"
+      },
+      {
+        "path": "ThirdParty/WebRTC-LICENSE.md",
+        "bytes": 2992,
+        "sha256": "843529896bae499c92af3ecade86855128f930334ba97530695ccecef56e966d"
+      },
+      {
+        "path": "project.yml",
+        "bytes": 3762,
+        "sha256": "fa6b3adda402e3eeee37dc255bf22f35f626747a27cc36bd6696edec7ad43e05"
+      }
+    ]
+  },
+  {
+    "name": "VersalChat-Mac-arm64.zip",
+    "bytes": 413604,
+    "sha256": "057a93bad3feed9e3423e05ca999b6d058bc1036719cc15285e96d3bd7b0789c",
+    "members": [
+      {
+        "path": "VersalChat.app/Contents/_CodeSignature/CodeResources",
+        "bytes": 2200,
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+      },
+      {
+        "path": "VersalChat.app/Contents/MacOS/VersalChat",
+        "bytes": 1767840,
+        "sha256": "11f4b13f1d202fb607ff77391587dc2faec21b2a92a6eb1b4e42ed3db700e092"
+      },
+      {
+        "path": "VersalChat.app/Contents/Info.plist",
+        "bytes": 735,
+        "sha256": "c8e1381f86019b2fdd4c2602655199eac7cec3ee0d81c3762c1e78698d37faca"
+      }
+    ]
+  },
+  {
+    "name": "VersalChat-Source.zip",
+    "bytes": 48008,
+    "sha256": "3a8f1280ac818fe5f748fa0af2ba0b8498d33e4ce1e5919e8345f1454ecdca76",
+    "members": [
+      {
+        "path": "VersalChat/README.md",
+        "bytes": 6660,
+        "sha256": "29ab3e3585c8b1b3e9fda70f71d5ea8e9485e9f0776018f39aaea064f94dbfa0"
+      },
+      {
+        "path": "VersalChat/Package.swift",
+        "bytes": 470,
+        "sha256": "ca6dc06f2e3ca2a199740013b4732aa2dbf0f92cc1beba8dbf7a6dfde951742f"
+      },
+      {
+        "path": "VersalChat/Tests/ReferenceRelay.py",
+        "bytes": 29409,
+        "sha256": "6491a81015c33db37d4085e6fd1e55719b7c19b05256b69891a42e80722f0db5"
+      },
+      {
+        "path": "VersalChat/Tests/relay_fixture.py",
+        "bytes": 522,
+        "sha256": "89c6e07fe6fb1984406e449b70f2a0953f880de93c6206d03d1356491009d722"
+      },
+      {
+        "path": "VersalChat/script/toolchain.sh",
+        "bytes": 318,
+        "sha256": "31a01df398af6d5deb3237966fd0074a2e13cdb0d116a040bf1bab9a9b7837bf"
+      },
+      {
+        "path": "VersalChat/script/test.sh",
+        "bytes": 464,
+        "sha256": "63b8b3acceb48b19d0bd1ca32abf68f43496eb8fc9166b2a7a509e9ca4c13c62"
+      },
+      {
+        "path": "VersalChat/script/build_and_run.sh",
+        "bytes": 1815,
+        "sha256": "89ff467bf6bf80b5a4a608c64a82154c976fdde04debe21ae04b634312b639ab"
+      },
+      {
+        "path": "VersalChat/Reference/API.md",
+        "bytes": 10454,
+        "sha256": "20d56b35cfd46cd9145ec3a466dc8a4b73fd86349af22d15812c6395064a5a44"
+      },
+      {
+        "path": "VersalChat/Reference/MAC_HANDOFF.md",
+        "bytes": 6039,
+        "sha256": "d77d73a5dde748efde9f1104cf4d2b4ba13f1edb19b83c0ab9e95aba335ebd3c"
+      },
+      {
+        "path": "VersalChat/Sources/VersalCore/APIClient.swift",
+        "bytes": 8346,
+        "sha256": "834f3cf41b3269a9fb01f439483558791984300d4814baf0d89ae188bda4a3af"
+      },
+      {
+        "path": "VersalChat/Sources/VersalCore/Models.swift",
+        "bytes": 5736,
+        "sha256": "517a4db0dacb712a988711d3adb21364bf4a9f4b880aba5ba66d0b3b1662b0e4"
+      },
+      {
+        "path": "VersalChat/Sources/VersalCore/SSEParser.swift",
+        "bytes": 1239,
+        "sha256": "5881d91d304afde2243d1c8a379aa24c161a08189405dddfb94460a83be17d1e"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/App/VersalChatApp.swift",
+        "bytes": 1258,
+        "sha256": "d804c64484652c2fb69a9cd5f5fa88f8044bcd3672860786a1bc8402d0aab268"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Stores/LocalState.swift",
+        "bytes": 1028,
+        "sha256": "6b9c6c714b6c09dab3f32c733437c8d81e7c26d3932c2e26706f5d09ad20e8f9"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Stores/ChatStore.swift",
+        "bytes": 11771,
+        "sha256": "b26d476a5b516ec6853a27c182c59fd4b400bcd7db7e202cffaf24f3dad85e85"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Stores/ObservationLog.swift",
+        "bytes": 1676,
+        "sha256": "4e2efbada9c8562f7dec5c91184923303d49b422fe9b72ed095dc6a8384ff5a7"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Views/SettingsView.swift",
+        "bytes": 2040,
+        "sha256": "2a260edd51bd37f391c4eed9e71b2c2ffc40f72b969c59e0fa845e8bd28c9015"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Views/DeviceView.swift",
+        "bytes": 2650,
+        "sha256": "1408808ab3cf3bc316164cb47ed06ecfd12ee652d29c9978f79f07e2a950f9b7"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Views/ChatView.swift",
+        "bytes": 4202,
+        "sha256": "170c651f881362fcf8b62e65f6f72baf72d54273073426bcdada6fc879b94535"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Views/ContentView.swift",
+        "bytes": 1565,
+        "sha256": "75cc64904623bb3c5bc1db519853e077ffaa0bc9da97d717c1153b892bf540fd"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Services/ConnectionDiagnostics.swift",
+        "bytes": 488,
+        "sha256": "1d5eac5beecc07ea681a2936960f92e7e63595c8493ab8475b6d53de8828dde8"
+      },
+      {
+        "path": "VersalChat/Sources/VersalChat/Services/Keychain.swift",
+        "bytes": 1678,
+        "sha256": "d6e49bb601992a490b15b4a5e10f252c68e56584f868798496d806bb07a0923f"
+      },
+      {
+        "path": "VersalChat/.codex/environments/environment.toml",
+        "bytes": 129,
+        "sha256": "d62bced1e4fe8cd3ec39a21a50c6e7829f978f03b67e0f03aa9c182120049814"
+      },
+      {
+        "path": "VersalChat/Tests/VersalCoreTests/RelayIntegrationTests.swift",
+        "bytes": 7009,
+        "sha256": "039f39f44467441048491fc1cfc580f3b984cc37b8ba06d0542d5748deeacb55"
+      },
+      {
+        "path": "VersalChat/Tests/VersalCoreTests/ProtocolTests.swift",
+        "bytes": 4978,
+        "sha256": "a737766d433490c6c03eac60a500091f5bfc56a32087cc601b9bbd2ef94a8707"
+      },
+      {
+        "path": "VersalChat/Tests/VersalCoreTests/ConnectionErrorTests.swift",
+        "bytes": 2094,
+        "sha256": "f825ba918fd39a674a43f0f87c39d60df75faae6275f7c9a04c222faf4e777fb"
+      },
+      {
+        "path": "VersalChat/Tests/VersalAppTests/LocalStorageTests.swift",
+        "bytes": 1591,
+        "sha256": "879e3942689ddd974126189e3ac28fe971ce10c396fbfe27efc92cf19d66a6ea"
+      },
+      {
+        "path": "VersalChat/Tests/VersalCoreTests/Fixtures/fixtures.json",
+        "bytes": 1356,
+        "sha256": "ec7ba64fcb69d81484fa71a26af85f9f87a2dd818efbffa8e63b7309648fe1b3"
+      }
+    ]
+  },
+  {
+    "name": "build17-offline-webrtc-cache.tar.gz",
+    "bytes": 46639632,
+    "sha256": "aa5c75c1fad75d1c14c544ff73de0d98a7997a02a6428b76e9da48ef00eeb69f",
+    "members": [
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/Info.plist",
+        "bytes": 1771,
+        "sha256": "b7272cee344168c97b380fd32efe84577e8482807ef38619fd97be364932f32f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/LICENSE",
+        "bytes": 1511,
+        "sha256": "ab00a482b6a3902e40211b43c5d0441962ea99b6cc7c25c0f243fa270b78d482"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCAudioDevice.h",
+        "bytes": 11897,
+        "sha256": "8b4bdd60ab38c0a092da4b1ad6064946a77b0ffe95c2e116a1643c8d8ca3d83d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCAudioSession.h",
+        "bytes": 12141,
+        "sha256": "7b6493297386b67b0c96e5c995b4d7cd0077f96b200cd3accc383d80bbc90538"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCAudioSessionConfiguration.h",
+        "bytes": 1745,
+        "sha256": "53a8cfe5f472de19f1466c6c95ebad05717788adc215db7584ad8794fc1a848d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCAudioSource.h",
+        "bytes": 1027,
+        "sha256": "a6f779223cf65891bd5964e516a340e32bba285147b8311691dfca008a724450"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCAudioTrack.h",
+        "bytes": 822,
+        "sha256": "443c3655c59902748f77299f32ab674aa9bea68928a0767e38ca73c1aea049cd"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCCVPixelBuffer.h",
+        "bytes": 1942,
+        "sha256": "bf4c5513bf9ad31a59d1896ecf2e9e2721d239ceea9a5ab28fbb96cced326c48"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCCallbackLogger.h",
+        "bytes": 1442,
+        "sha256": "2f9d7f7af93170e993bfc7872d0b0ed167418c86bf64c708fa2235d21c8bd451"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCCameraPreviewView.h",
+        "bytes": 954,
+        "sha256": "bfbbd89903773cf8ad3a2b3655c29f7540a722b6429a112b9a5fd82ef99a8a5a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCCameraVideoCapturer.h",
+        "bytes": 2565,
+        "sha256": "73a4d02c4a5a50e4faa8aa166c0c34b1a10ee234fd48a6dbe10f4cc9e929cef5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCCertificate.h",
+        "bytes": 1787,
+        "sha256": "829bf28d2c989d489e01a6a1094dcd3c5df819a21a2649be99203d33f60f686d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCCodecSpecificInfo.h",
+        "bytes": 725,
+        "sha256": "2c0bfc54566e8c833a0b8641be5005ea4e2646cae863d0ff09d4052cc6790104"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCCodecSpecificInfoH264.h",
+        "bytes": 1009,
+        "sha256": "05fdff6dc23149c2096f0fe04f7b152be8c61e08f2e8f08def64b24de0ad790d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCConfiguration.h",
+        "bytes": 9929,
+        "sha256": "da7b60c5c2532d3c9e1dc3a511567dc6c330437a296358eabfc11e14ca2fb35e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCCryptoOptions.h",
+        "bytes": 2993,
+        "sha256": "22d274a35fc6fdc83a61394fa139ec1de3e03724f8ceffdf5679f8e1687cf2c0"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCDataChannel.h",
+        "bytes": 4031,
+        "sha256": "3c35ce615ce97bcb0d8cdd7d034f54b4295fc213826cd7f0f4744cbbd89d2cb0"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCDataChannelConfiguration.h",
+        "bytes": 1653,
+        "sha256": "6ffb6928167fac2ca4460e1bf76e6f60048fcf5e0b2204082f63e138fc800251"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCDefaultVideoDecoderFactory.h",
+        "bytes": 889,
+        "sha256": "217eac5c461c1cb285d2b8a477ff3b54cf8fe749db1081a8bc1518a685a46428"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCDefaultVideoEncoderFactory.h",
+        "bytes": 1037,
+        "sha256": "e95ef53e8a59fd1a0428bdee4349025ec0131658c546060ec06bc80fda0b64e4"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCDispatcher.h",
+        "bytes": 1604,
+        "sha256": "e76921ca0a07064c9c00964d16b67c646a33c03aa004a55d1b3eb9b495993958"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCDtlsFingerprint.h",
+        "bytes": 1264,
+        "sha256": "1418c3b63f1923ec4d1dff0a57f4adaab00a10d619797d27a0001a7185eb5a69"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCDtmfSender.h",
+        "bytes": 2517,
+        "sha256": "f9cb67acb1efa1b999b79fe037a619728f31ea30fe2c525ee50ab746b8d75b97"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCEAGLVideoView.h",
+        "bytes": 1478,
+        "sha256": "93774a1cddc8f7201ba8af01f5383691d6bbe612a188e9a899919630ef160d40"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCEncodedImage.h",
+        "bytes": 1746,
+        "sha256": "aeaf4bb44898ce40e4fd81dadeeef48be01787b18959d713754d11a476035160"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCFieldTrials.h",
+        "bytes": 1461,
+        "sha256": "1e16289dfdd61c3ef603a99c80fba059bc13d7142da28dc31991f744eedbdc77"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCFileLogger.h",
+        "bytes": 2631,
+        "sha256": "88ef582e8976220a3513d9f837e194dc70e956c668019d172bb60f4d06733f1a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCFileVideoCapturer.h",
+        "bytes": 1457,
+        "sha256": "94232da252ed518b48209b115ab427c8b2b5e357e431348225249abc72267d9f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCH264ProfileLevelId.h",
+        "bytes": 1872,
+        "sha256": "6ab2e0a76bc535aca7f340880e66826dec241c3f845e528c622028daca70e87b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCI420Buffer.h",
+        "bytes": 693,
+        "sha256": "d868eea0c89fedc2666629b987b24852fe8603c4a131cb42572dbae0ad982389"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCIceCandidate.h",
+        "bytes": 1453,
+        "sha256": "991cafef402701603fe1bd9571e1126f1cb3ad8f5e299292d415e0000ec724fc"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCIceCandidateErrorEvent.h",
+        "bytes": 1651,
+        "sha256": "a261299c4410bfdcf24a29289f18bb7106cd68bae20b90c3df8a87a64c7a8dd2"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCIceServer.h",
+        "bytes": 4506,
+        "sha256": "96ac29518d75b96f71c4c498843496510b8fbb297f9667921ff3bd98299dc42b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCLegacyStatsReport.h",
+        "bytes": 1117,
+        "sha256": "d4e84adb391d69d0f120e1a4e3be4900ef9ae4d855fca3e824bc22cd93226f80"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCLogging.h",
+        "bytes": 2460,
+        "sha256": "736f070aa6eee94fd93e09a8b13b03a6ceb23950c56f1f42675899acab36b612"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMTLVideoView.h",
+        "bytes": 1238,
+        "sha256": "2dd6fe12936f18dfb5131ae3f86838cd6e357b7095736f860dfd87fe5b2e9056"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMacros.h",
+        "bytes": 2090,
+        "sha256": "c5a1630f4bb0188ee5fc1eefef149af73ab666e98178252d9d3bcebf9a291094"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMediaConstraints.h",
+        "bytes": 1762,
+        "sha256": "8f93f4f2016d48d947fab6dd64033dd12aec22eaae7f3a297f5c76f02cade1e1"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMediaSource.h",
+        "bytes": 885,
+        "sha256": "5f21eb276df3158df35a68d0e475c05708b8b0f3f5b878366269421a43ff45c5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMediaStream.h",
+        "bytes": 1631,
+        "sha256": "a5be4d0ce7aca440af069a6b37375ace6ac9f5a55e18be596d85c6aaf3865f4b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMediaStreamTrack.h",
+        "bytes": 1423,
+        "sha256": "82f57eb0d0943e58f1c2de7deef19563b8705cba33d26ed37a2d33113233c827"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMetrics.h",
+        "bytes": 834,
+        "sha256": "8345c18b6de97bbc55a4f6e1d9ff3cff7efe19910cf6d97f90e0f9d9ab2d0700"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMetricsSampleInfo.h",
+        "bytes": 1249,
+        "sha256": "f42400721f2fc2958243d7fe67cef0f217519501d8fe9de26683691d59409c7c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMutableI420Buffer.h",
+        "bytes": 800,
+        "sha256": "39acd5d401f942c0c1f4991b66cc3e103f20bb583d9b0e774791af822dcb3b7c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCMutableYUVPlanarBuffer.h",
+        "bytes": 884,
+        "sha256": "51c4d3703a10e689c8fabe099c6e7090f6d186584c52caad2b593b9fc914d354"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCNativeI420Buffer.h",
+        "bytes": 722,
+        "sha256": "a871e4d03b9b28a2f244cf8f44844b7d6d632feaddcc86404ab69550e203436d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCNativeMutableI420Buffer.h",
+        "bytes": 783,
+        "sha256": "a0402a848a3bd265fe4d837f2ad29f449efae6ea3c110c291c41ea8a3c103c34"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCNetworkMonitor.h",
+        "bytes": 667,
+        "sha256": "83f3f188218fb9015deb4ad81abc34f994a1398f3ec11c2e44a55f4803ccef77"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCPeerConnection.h",
+        "bytes": 17084,
+        "sha256": "fb072cda348b7a9cdbfbaf638c9a7b5594bafbf8cc988b977c383971d8a9bf48"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCPeerConnectionFactory.h",
+        "bytes": 5626,
+        "sha256": "115c2e18db5160de4b2a07559824c77eed16fa85373d48b025786bc3b9056bd5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCPeerConnectionFactoryOptions.h",
+        "bytes": 1092,
+        "sha256": "5efecc02e6c460c420e94dcb6ba0663f594dc2d417ae749893931d7b68f55c5e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtcpParameters.h",
+        "bytes": 828,
+        "sha256": "786b71f5cf53c50b9245134bcac38a29a1279fe9809c6df9b4d3e2ded92f8cdf"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpCapabilities.h",
+        "bytes": 919,
+        "sha256": "4adf327a3709926d19dc87619a55abe7a501d7eac977db49ed7029934d2a541c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpCodecCapability.h",
+        "bytes": 1758,
+        "sha256": "b309fb5642a1ec8e4bfda94a82c61d3ef66150606fb5bcdf30d4e3a7461b8287"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpCodecParameters.h",
+        "bytes": 2483,
+        "sha256": "fe9e502253b333d8913d4e20768f63ad208aaba68bfe799f4b740cca70fe462d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpEncodingParameters.h",
+        "bytes": 2554,
+        "sha256": "1b115d19287fae3710eb09cfb2eae0a0650d070261b3a9d05075f6de5f18e868"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpHeaderExtension.h",
+        "bytes": 980,
+        "sha256": "f228985e58229d950c0e8a0a0380b9224da2d5330c1df8d947c84bef5fdb3b24"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpHeaderExtensionCapability.h",
+        "bytes": 1211,
+        "sha256": "81e2db46ca5cefae15dc78386633878c3094abfdea89a227242625f340d105c4"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpParameters.h",
+        "bytes": 2287,
+        "sha256": "07760105f66cd369b04144994815dccbb481f076902e4580068de2d8753fbeb7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpReceiver.h",
+        "bytes": 3559,
+        "sha256": "c557abbd58565cb1078d8db921891655160d3a94c4f1d2f50b8bf06c02c2e770"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpSender.h",
+        "bytes": 1702,
+        "sha256": "2dcbf3ba00dcbd5450e79a68998d082516eb96e36707d64aab0da5eeb2b9bb20"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpSource.h",
+        "bytes": 2014,
+        "sha256": "e21473bc2e3e7839ce8108537575027d5e2c99f7f78ba5b890dd1de25dfd62e5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCRtpTransceiver.h",
+        "bytes": 7359,
+        "sha256": "8663654d47056dbf7ec9ceb9c09110472c9d9458ac3c5c3d34942a02898f1f80"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCSSLAdapter.h",
+        "bytes": 697,
+        "sha256": "3c3e17c93efc321012da8d2e91f4f503433c86fa66dbca842dd2e7b115448501"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCSSLCertificateVerifier.h",
+        "bytes": 692,
+        "sha256": "67e9ca71f36cf0dadda6f65ebcc08c0e6cc22c57d147bacc5e00450f46509f7d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCSessionDescription.h",
+        "bytes": 1421,
+        "sha256": "e2eda0df572420144c66f517349504071ba6e31b500796c57bdcab2d115a8123"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCStatisticsReport.h",
+        "bytes": 1897,
+        "sha256": "32f000f670b4ba423af55bed9f59c0e7dc59ce9c1be548233a1225093c1b706c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCTracing.h",
+        "bytes": 785,
+        "sha256": "fb04c6178b892f3169a9750880a3a65adf696806533467943a92e0a1563998ab"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoCapturer.h",
+        "bytes": 1036,
+        "sha256": "4f2dd94d5e2665d8b550d6b5b31511621a7702947c59196d60244e013f147264"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoCodecConstants.h",
+        "bytes": 625,
+        "sha256": "de7beff317d76cd41c4502bc346d6c10c1994e0230a514af2fc5e3f54397c9de"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoCodecInfo.h",
+        "bytes": 1453,
+        "sha256": "433a01fce61a6ff3c617d393fcd2787a6c5bbc4e2522f923eed1ddb3baeb48e9"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoDecoder.h",
+        "bytes": 1395,
+        "sha256": "e20a9ed8af02b17bbe5862681a89183570a3112ff29c78198b121b5552eec234"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoDecoderAV1.h",
+        "bytes": 1131,
+        "sha256": "1406261af59e09e4b85f5afa73713e04a1f0e9a6196ae8a29d091606889acb08"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoDecoderFactory.h",
+        "bytes": 1000,
+        "sha256": "5be7d305d903c5e03d08bb7a5d2429359c262461af2936086f010c4b66fafd84"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoDecoderFactoryH264.h",
+        "bytes": 643,
+        "sha256": "174b3f684ddeffa9ae598f56814181717ba4c6c0c166c85a3ffcfb86e33bfd4f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoDecoderH264.h",
+        "bytes": 859,
+        "sha256": "ee4fd1d49fe71e85c7138de86e0de8a9ebe1ed6c0dbd61d3260a25f1ab7123c3"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoDecoderVP8.h",
+        "bytes": 1119,
+        "sha256": "5115de503f30df575dd85ddd961be30dc6f937d6e5cd25fa007ff4d2b1ed4f3d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoDecoderVP9.h",
+        "bytes": 1153,
+        "sha256": "ea4b303f01f30331d2f9a95332d28dcc4da3e8907e9492459f1dc28e9427c5d1"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoder.h",
+        "bytes": 2398,
+        "sha256": "332713da4cf565f0bda8d051448df5ddfd9602a2e90214b7f092363750430bba"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoderAV1.h",
+        "bytes": 1327,
+        "sha256": "86506afc8d2d6e6ac6989eaa643c8b1d0eef4c57d7a86442a156042b1a932b81"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoderFactory.h",
+        "bytes": 2510,
+        "sha256": "29ec7fff2875acd6ac1448ba2bdbb53051f732e743ffe3b5971a27be15ee8932"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoderFactoryH264.h",
+        "bytes": 643,
+        "sha256": "fd2a1f7896d370de56f764beb08eea00d96d38d0469785ccf473b2441cbb986c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoderH264.h",
+        "bytes": 942,
+        "sha256": "af0342e3eb9af597a95854bad42ce384abc5cd525a8cf4e4310ad3e192b223d3"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoderQpThresholds.h",
+        "bytes": 869,
+        "sha256": "168446386b4a60e9ce12a983ac5bfe02e6b520809baa2cd47f8c90c05d1756d7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoderSettings.h",
+        "bytes": 1281,
+        "sha256": "9cee87a96f62bdec65cf2687c65e3105aaecbc0d67ec0c310309083d7d4b8850"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoderVP8.h",
+        "bytes": 1293,
+        "sha256": "15c285e75e981452280c16a33da01ddd0da1fa81428ebe4fcc6bdfad507c6bd7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoEncoderVP9.h",
+        "bytes": 1336,
+        "sha256": "e6cb50f50460355bf2ed710fc1e9ec7603c402cfb69f1b3f4ceb35aa66545bf2"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoFrame.h",
+        "bytes": 1910,
+        "sha256": "f1e92e545812a09b1195649ad468360f7d9dc74fe153d97880aa54e70cd823b7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoFrameBuffer.h",
+        "bytes": 1315,
+        "sha256": "4de08bf0f0c4c0edb395922ca3f66591eb6c5ea32db716bf0016a22946832e4a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoRenderer.h",
+        "bytes": 1047,
+        "sha256": "3a38ff991169a6ac49026c05893f3803d48fcd12f776052f02498b025f57cc82"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoSource.h",
+        "bytes": 1253,
+        "sha256": "f25afe454fb27aa47b37048315aa4d9fcf00fb05115715fac678e969a026fbbf"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoTrack.h",
+        "bytes": 1162,
+        "sha256": "f6fc16b716bebd86cbe238a9e9095a30cbc9eca60504d338f5f7fcedeb39f39c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCVideoViewShading.h",
+        "bytes": 1366,
+        "sha256": "547455720fa05b753fa969480ef044ac05beb66a79f4331727ad7859615f3515"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/RTCYUVPlanarBuffer.h",
+        "bytes": 1649,
+        "sha256": "bb04f014c83e3129cf2d1e02355b5966e3966f362baa97593a37a7508b1c9350"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/UIDevice+RTCDevice.h",
+        "bytes": 501,
+        "sha256": "ed640398833fc3a1a6388ea3586edc1ee345fc0258ea8f8602f298f86467575c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Headers/WebRTC.h",
+        "bytes": 3974,
+        "sha256": "23374d0253b5c558604895a2652075ac999409454aa0610ddb449b088b53825f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Info.plist",
+        "bytes": 751,
+        "sha256": "4b253c3cd05c7c164affa7480aa266b1dda8f12ae5c9fcdb913c5039af6b5963"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/Modules/module.modulemap",
+        "bytes": 93,
+        "sha256": "3cb671b4908a77ed66fa372f5d29b7939faf6a9a82dfe76e084cc54f6aa48739"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/PrivacyInfo.xcprivacy",
+        "bytes": 845,
+        "sha256": "eb9337f2dee5992f74ae2b10f78f526d3eec1da8cfde029131081c0b18579614"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/WebRTC",
+        "bytes": 12473080,
+        "sha256": "bf713c8b3469c31f000fe44cd9ebc48a1c872706e3540bdd6d3699e63a6c2cc9"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Headers",
+        "link": "Versions/Current/Headers"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Modules",
+        "link": "Versions/Current/Modules"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Resources",
+        "link": "Versions/Current/Resources"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCAudioDevice.h",
+        "bytes": 11897,
+        "sha256": "8b4bdd60ab38c0a092da4b1ad6064946a77b0ffe95c2e116a1643c8d8ca3d83d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCAudioSession.h",
+        "bytes": 12141,
+        "sha256": "7b6493297386b67b0c96e5c995b4d7cd0077f96b200cd3accc383d80bbc90538"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCAudioSessionConfiguration.h",
+        "bytes": 1745,
+        "sha256": "53a8cfe5f472de19f1466c6c95ebad05717788adc215db7584ad8794fc1a848d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCAudioSource.h",
+        "bytes": 1027,
+        "sha256": "a6f779223cf65891bd5964e516a340e32bba285147b8311691dfca008a724450"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCAudioTrack.h",
+        "bytes": 822,
+        "sha256": "443c3655c59902748f77299f32ab674aa9bea68928a0767e38ca73c1aea049cd"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCCVPixelBuffer.h",
+        "bytes": 1942,
+        "sha256": "bf4c5513bf9ad31a59d1896ecf2e9e2721d239ceea9a5ab28fbb96cced326c48"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCCallbackLogger.h",
+        "bytes": 1442,
+        "sha256": "2f9d7f7af93170e993bfc7872d0b0ed167418c86bf64c708fa2235d21c8bd451"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCCameraPreviewView.h",
+        "bytes": 954,
+        "sha256": "bfbbd89903773cf8ad3a2b3655c29f7540a722b6429a112b9a5fd82ef99a8a5a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCCameraVideoCapturer.h",
+        "bytes": 2565,
+        "sha256": "73a4d02c4a5a50e4faa8aa166c0c34b1a10ee234fd48a6dbe10f4cc9e929cef5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCCertificate.h",
+        "bytes": 1787,
+        "sha256": "829bf28d2c989d489e01a6a1094dcd3c5df819a21a2649be99203d33f60f686d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCCodecSpecificInfo.h",
+        "bytes": 725,
+        "sha256": "2c0bfc54566e8c833a0b8641be5005ea4e2646cae863d0ff09d4052cc6790104"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCCodecSpecificInfoH264.h",
+        "bytes": 1009,
+        "sha256": "05fdff6dc23149c2096f0fe04f7b152be8c61e08f2e8f08def64b24de0ad790d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCConfiguration.h",
+        "bytes": 9929,
+        "sha256": "da7b60c5c2532d3c9e1dc3a511567dc6c330437a296358eabfc11e14ca2fb35e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCCryptoOptions.h",
+        "bytes": 2993,
+        "sha256": "22d274a35fc6fdc83a61394fa139ec1de3e03724f8ceffdf5679f8e1687cf2c0"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCDataChannel.h",
+        "bytes": 4031,
+        "sha256": "3c35ce615ce97bcb0d8cdd7d034f54b4295fc213826cd7f0f4744cbbd89d2cb0"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCDataChannelConfiguration.h",
+        "bytes": 1653,
+        "sha256": "6ffb6928167fac2ca4460e1bf76e6f60048fcf5e0b2204082f63e138fc800251"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCDefaultVideoDecoderFactory.h",
+        "bytes": 889,
+        "sha256": "217eac5c461c1cb285d2b8a477ff3b54cf8fe749db1081a8bc1518a685a46428"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCDefaultVideoEncoderFactory.h",
+        "bytes": 1037,
+        "sha256": "e95ef53e8a59fd1a0428bdee4349025ec0131658c546060ec06bc80fda0b64e4"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCDispatcher.h",
+        "bytes": 1604,
+        "sha256": "e76921ca0a07064c9c00964d16b67c646a33c03aa004a55d1b3eb9b495993958"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCDtlsFingerprint.h",
+        "bytes": 1264,
+        "sha256": "1418c3b63f1923ec4d1dff0a57f4adaab00a10d619797d27a0001a7185eb5a69"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCDtmfSender.h",
+        "bytes": 2517,
+        "sha256": "f9cb67acb1efa1b999b79fe037a619728f31ea30fe2c525ee50ab746b8d75b97"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCEAGLVideoView.h",
+        "bytes": 1478,
+        "sha256": "93774a1cddc8f7201ba8af01f5383691d6bbe612a188e9a899919630ef160d40"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCEncodedImage.h",
+        "bytes": 1746,
+        "sha256": "aeaf4bb44898ce40e4fd81dadeeef48be01787b18959d713754d11a476035160"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCFieldTrials.h",
+        "bytes": 1461,
+        "sha256": "1e16289dfdd61c3ef603a99c80fba059bc13d7142da28dc31991f744eedbdc77"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCFileLogger.h",
+        "bytes": 2631,
+        "sha256": "88ef582e8976220a3513d9f837e194dc70e956c668019d172bb60f4d06733f1a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCFileVideoCapturer.h",
+        "bytes": 1457,
+        "sha256": "94232da252ed518b48209b115ab427c8b2b5e357e431348225249abc72267d9f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCH264ProfileLevelId.h",
+        "bytes": 1872,
+        "sha256": "6ab2e0a76bc535aca7f340880e66826dec241c3f845e528c622028daca70e87b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCI420Buffer.h",
+        "bytes": 693,
+        "sha256": "d868eea0c89fedc2666629b987b24852fe8603c4a131cb42572dbae0ad982389"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCIceCandidate.h",
+        "bytes": 1453,
+        "sha256": "991cafef402701603fe1bd9571e1126f1cb3ad8f5e299292d415e0000ec724fc"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCIceCandidateErrorEvent.h",
+        "bytes": 1651,
+        "sha256": "a261299c4410bfdcf24a29289f18bb7106cd68bae20b90c3df8a87a64c7a8dd2"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCIceServer.h",
+        "bytes": 4506,
+        "sha256": "96ac29518d75b96f71c4c498843496510b8fbb297f9667921ff3bd98299dc42b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCLegacyStatsReport.h",
+        "bytes": 1117,
+        "sha256": "d4e84adb391d69d0f120e1a4e3be4900ef9ae4d855fca3e824bc22cd93226f80"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCLogging.h",
+        "bytes": 2460,
+        "sha256": "736f070aa6eee94fd93e09a8b13b03a6ceb23950c56f1f42675899acab36b612"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMTLVideoView.h",
+        "bytes": 1238,
+        "sha256": "2dd6fe12936f18dfb5131ae3f86838cd6e357b7095736f860dfd87fe5b2e9056"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMacros.h",
+        "bytes": 2090,
+        "sha256": "c5a1630f4bb0188ee5fc1eefef149af73ab666e98178252d9d3bcebf9a291094"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMediaConstraints.h",
+        "bytes": 1762,
+        "sha256": "8f93f4f2016d48d947fab6dd64033dd12aec22eaae7f3a297f5c76f02cade1e1"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMediaSource.h",
+        "bytes": 885,
+        "sha256": "5f21eb276df3158df35a68d0e475c05708b8b0f3f5b878366269421a43ff45c5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMediaStream.h",
+        "bytes": 1631,
+        "sha256": "a5be4d0ce7aca440af069a6b37375ace6ac9f5a55e18be596d85c6aaf3865f4b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMediaStreamTrack.h",
+        "bytes": 1423,
+        "sha256": "82f57eb0d0943e58f1c2de7deef19563b8705cba33d26ed37a2d33113233c827"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMetrics.h",
+        "bytes": 834,
+        "sha256": "8345c18b6de97bbc55a4f6e1d9ff3cff7efe19910cf6d97f90e0f9d9ab2d0700"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMetricsSampleInfo.h",
+        "bytes": 1249,
+        "sha256": "f42400721f2fc2958243d7fe67cef0f217519501d8fe9de26683691d59409c7c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMutableI420Buffer.h",
+        "bytes": 800,
+        "sha256": "39acd5d401f942c0c1f4991b66cc3e103f20bb583d9b0e774791af822dcb3b7c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCMutableYUVPlanarBuffer.h",
+        "bytes": 884,
+        "sha256": "51c4d3703a10e689c8fabe099c6e7090f6d186584c52caad2b593b9fc914d354"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCNativeI420Buffer.h",
+        "bytes": 722,
+        "sha256": "a871e4d03b9b28a2f244cf8f44844b7d6d632feaddcc86404ab69550e203436d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCNativeMutableI420Buffer.h",
+        "bytes": 783,
+        "sha256": "a0402a848a3bd265fe4d837f2ad29f449efae6ea3c110c291c41ea8a3c103c34"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCNetworkMonitor.h",
+        "bytes": 667,
+        "sha256": "83f3f188218fb9015deb4ad81abc34f994a1398f3ec11c2e44a55f4803ccef77"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCPeerConnection.h",
+        "bytes": 17084,
+        "sha256": "fb072cda348b7a9cdbfbaf638c9a7b5594bafbf8cc988b977c383971d8a9bf48"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCPeerConnectionFactory.h",
+        "bytes": 5626,
+        "sha256": "115c2e18db5160de4b2a07559824c77eed16fa85373d48b025786bc3b9056bd5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCPeerConnectionFactoryOptions.h",
+        "bytes": 1092,
+        "sha256": "5efecc02e6c460c420e94dcb6ba0663f594dc2d417ae749893931d7b68f55c5e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtcpParameters.h",
+        "bytes": 828,
+        "sha256": "786b71f5cf53c50b9245134bcac38a29a1279fe9809c6df9b4d3e2ded92f8cdf"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpCapabilities.h",
+        "bytes": 919,
+        "sha256": "4adf327a3709926d19dc87619a55abe7a501d7eac977db49ed7029934d2a541c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpCodecCapability.h",
+        "bytes": 1758,
+        "sha256": "b309fb5642a1ec8e4bfda94a82c61d3ef66150606fb5bcdf30d4e3a7461b8287"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpCodecParameters.h",
+        "bytes": 2483,
+        "sha256": "fe9e502253b333d8913d4e20768f63ad208aaba68bfe799f4b740cca70fe462d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpEncodingParameters.h",
+        "bytes": 2554,
+        "sha256": "1b115d19287fae3710eb09cfb2eae0a0650d070261b3a9d05075f6de5f18e868"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpHeaderExtension.h",
+        "bytes": 980,
+        "sha256": "f228985e58229d950c0e8a0a0380b9224da2d5330c1df8d947c84bef5fdb3b24"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpHeaderExtensionCapability.h",
+        "bytes": 1211,
+        "sha256": "81e2db46ca5cefae15dc78386633878c3094abfdea89a227242625f340d105c4"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpParameters.h",
+        "bytes": 2287,
+        "sha256": "07760105f66cd369b04144994815dccbb481f076902e4580068de2d8753fbeb7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpReceiver.h",
+        "bytes": 3559,
+        "sha256": "c557abbd58565cb1078d8db921891655160d3a94c4f1d2f50b8bf06c02c2e770"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpSender.h",
+        "bytes": 1702,
+        "sha256": "2dcbf3ba00dcbd5450e79a68998d082516eb96e36707d64aab0da5eeb2b9bb20"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpSource.h",
+        "bytes": 2014,
+        "sha256": "e21473bc2e3e7839ce8108537575027d5e2c99f7f78ba5b890dd1de25dfd62e5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCRtpTransceiver.h",
+        "bytes": 7359,
+        "sha256": "8663654d47056dbf7ec9ceb9c09110472c9d9458ac3c5c3d34942a02898f1f80"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCSSLAdapter.h",
+        "bytes": 697,
+        "sha256": "3c3e17c93efc321012da8d2e91f4f503433c86fa66dbca842dd2e7b115448501"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCSSLCertificateVerifier.h",
+        "bytes": 692,
+        "sha256": "67e9ca71f36cf0dadda6f65ebcc08c0e6cc22c57d147bacc5e00450f46509f7d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCSessionDescription.h",
+        "bytes": 1421,
+        "sha256": "e2eda0df572420144c66f517349504071ba6e31b500796c57bdcab2d115a8123"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCStatisticsReport.h",
+        "bytes": 1897,
+        "sha256": "32f000f670b4ba423af55bed9f59c0e7dc59ce9c1be548233a1225093c1b706c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCTracing.h",
+        "bytes": 785,
+        "sha256": "fb04c6178b892f3169a9750880a3a65adf696806533467943a92e0a1563998ab"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoCapturer.h",
+        "bytes": 1036,
+        "sha256": "4f2dd94d5e2665d8b550d6b5b31511621a7702947c59196d60244e013f147264"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoCodecConstants.h",
+        "bytes": 625,
+        "sha256": "de7beff317d76cd41c4502bc346d6c10c1994e0230a514af2fc5e3f54397c9de"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoCodecInfo.h",
+        "bytes": 1453,
+        "sha256": "433a01fce61a6ff3c617d393fcd2787a6c5bbc4e2522f923eed1ddb3baeb48e9"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoDecoder.h",
+        "bytes": 1395,
+        "sha256": "e20a9ed8af02b17bbe5862681a89183570a3112ff29c78198b121b5552eec234"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderAV1.h",
+        "bytes": 1131,
+        "sha256": "1406261af59e09e4b85f5afa73713e04a1f0e9a6196ae8a29d091606889acb08"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderFactory.h",
+        "bytes": 1000,
+        "sha256": "5be7d305d903c5e03d08bb7a5d2429359c262461af2936086f010c4b66fafd84"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderFactoryH264.h",
+        "bytes": 643,
+        "sha256": "174b3f684ddeffa9ae598f56814181717ba4c6c0c166c85a3ffcfb86e33bfd4f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderH264.h",
+        "bytes": 859,
+        "sha256": "ee4fd1d49fe71e85c7138de86e0de8a9ebe1ed6c0dbd61d3260a25f1ab7123c3"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderVP8.h",
+        "bytes": 1119,
+        "sha256": "5115de503f30df575dd85ddd961be30dc6f937d6e5cd25fa007ff4d2b1ed4f3d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderVP9.h",
+        "bytes": 1153,
+        "sha256": "ea4b303f01f30331d2f9a95332d28dcc4da3e8907e9492459f1dc28e9427c5d1"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoder.h",
+        "bytes": 2398,
+        "sha256": "332713da4cf565f0bda8d051448df5ddfd9602a2e90214b7f092363750430bba"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderAV1.h",
+        "bytes": 1327,
+        "sha256": "86506afc8d2d6e6ac6989eaa643c8b1d0eef4c57d7a86442a156042b1a932b81"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderFactory.h",
+        "bytes": 2510,
+        "sha256": "29ec7fff2875acd6ac1448ba2bdbb53051f732e743ffe3b5971a27be15ee8932"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderFactoryH264.h",
+        "bytes": 643,
+        "sha256": "fd2a1f7896d370de56f764beb08eea00d96d38d0469785ccf473b2441cbb986c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderH264.h",
+        "bytes": 942,
+        "sha256": "af0342e3eb9af597a95854bad42ce384abc5cd525a8cf4e4310ad3e192b223d3"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderQpThresholds.h",
+        "bytes": 869,
+        "sha256": "168446386b4a60e9ce12a983ac5bfe02e6b520809baa2cd47f8c90c05d1756d7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderSettings.h",
+        "bytes": 1281,
+        "sha256": "9cee87a96f62bdec65cf2687c65e3105aaecbc0d67ec0c310309083d7d4b8850"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderVP8.h",
+        "bytes": 1293,
+        "sha256": "15c285e75e981452280c16a33da01ddd0da1fa81428ebe4fcc6bdfad507c6bd7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderVP9.h",
+        "bytes": 1336,
+        "sha256": "e6cb50f50460355bf2ed710fc1e9ec7603c402cfb69f1b3f4ceb35aa66545bf2"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoFrame.h",
+        "bytes": 1910,
+        "sha256": "f1e92e545812a09b1195649ad468360f7d9dc74fe153d97880aa54e70cd823b7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoFrameBuffer.h",
+        "bytes": 1315,
+        "sha256": "4de08bf0f0c4c0edb395922ca3f66591eb6c5ea32db716bf0016a22946832e4a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoRenderer.h",
+        "bytes": 1047,
+        "sha256": "3a38ff991169a6ac49026c05893f3803d48fcd12f776052f02498b025f57cc82"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoSource.h",
+        "bytes": 1253,
+        "sha256": "f25afe454fb27aa47b37048315aa4d9fcf00fb05115715fac678e969a026fbbf"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoTrack.h",
+        "bytes": 1162,
+        "sha256": "f6fc16b716bebd86cbe238a9e9095a30cbc9eca60504d338f5f7fcedeb39f39c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCVideoViewShading.h",
+        "bytes": 1366,
+        "sha256": "547455720fa05b753fa969480ef044ac05beb66a79f4331727ad7859615f3515"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/RTCYUVPlanarBuffer.h",
+        "bytes": 1649,
+        "sha256": "bb04f014c83e3129cf2d1e02355b5966e3966f362baa97593a37a7508b1c9350"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/UIDevice+RTCDevice.h",
+        "bytes": 501,
+        "sha256": "ed640398833fc3a1a6388ea3586edc1ee345fc0258ea8f8602f298f86467575c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Headers/WebRTC.h",
+        "bytes": 3974,
+        "sha256": "23374d0253b5c558604895a2652075ac999409454aa0610ddb449b088b53825f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Modules/module.modulemap",
+        "bytes": 93,
+        "sha256": "3cb671b4908a77ed66fa372f5d29b7939faf6a9a82dfe76e084cc54f6aa48739"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Resources/Info.plist",
+        "bytes": 745,
+        "sha256": "68b5ec7995691534157d159ebfff662985e0fbecc63d44fbf9f56d09de97754a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
+        "bytes": 845,
+        "sha256": "eb9337f2dee5992f74ae2b10f78f526d3eec1da8cfde029131081c0b18579614"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/A/WebRTC",
+        "bytes": 30261424,
+        "sha256": "dad9b62d624892719adf323f0060a5d876304b0dac094701a6f3e7acf352f00a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/Versions/Current",
+        "link": "A"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-maccatalyst/WebRTC.framework/WebRTC",
+        "link": "Versions/Current/WebRTC"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCAudioDevice.h",
+        "bytes": 11897,
+        "sha256": "8b4bdd60ab38c0a092da4b1ad6064946a77b0ffe95c2e116a1643c8d8ca3d83d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCAudioSession.h",
+        "bytes": 12141,
+        "sha256": "7b6493297386b67b0c96e5c995b4d7cd0077f96b200cd3accc383d80bbc90538"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCAudioSessionConfiguration.h",
+        "bytes": 1745,
+        "sha256": "53a8cfe5f472de19f1466c6c95ebad05717788adc215db7584ad8794fc1a848d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCAudioSource.h",
+        "bytes": 1027,
+        "sha256": "a6f779223cf65891bd5964e516a340e32bba285147b8311691dfca008a724450"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCAudioTrack.h",
+        "bytes": 822,
+        "sha256": "443c3655c59902748f77299f32ab674aa9bea68928a0767e38ca73c1aea049cd"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCCVPixelBuffer.h",
+        "bytes": 1942,
+        "sha256": "bf4c5513bf9ad31a59d1896ecf2e9e2721d239ceea9a5ab28fbb96cced326c48"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCCallbackLogger.h",
+        "bytes": 1442,
+        "sha256": "2f9d7f7af93170e993bfc7872d0b0ed167418c86bf64c708fa2235d21c8bd451"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCCameraPreviewView.h",
+        "bytes": 954,
+        "sha256": "bfbbd89903773cf8ad3a2b3655c29f7540a722b6429a112b9a5fd82ef99a8a5a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCCameraVideoCapturer.h",
+        "bytes": 2565,
+        "sha256": "73a4d02c4a5a50e4faa8aa166c0c34b1a10ee234fd48a6dbe10f4cc9e929cef5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCCertificate.h",
+        "bytes": 1787,
+        "sha256": "829bf28d2c989d489e01a6a1094dcd3c5df819a21a2649be99203d33f60f686d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCCodecSpecificInfo.h",
+        "bytes": 725,
+        "sha256": "2c0bfc54566e8c833a0b8641be5005ea4e2646cae863d0ff09d4052cc6790104"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCCodecSpecificInfoH264.h",
+        "bytes": 1009,
+        "sha256": "05fdff6dc23149c2096f0fe04f7b152be8c61e08f2e8f08def64b24de0ad790d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCConfiguration.h",
+        "bytes": 9929,
+        "sha256": "da7b60c5c2532d3c9e1dc3a511567dc6c330437a296358eabfc11e14ca2fb35e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCCryptoOptions.h",
+        "bytes": 2993,
+        "sha256": "22d274a35fc6fdc83a61394fa139ec1de3e03724f8ceffdf5679f8e1687cf2c0"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCDataChannel.h",
+        "bytes": 4031,
+        "sha256": "3c35ce615ce97bcb0d8cdd7d034f54b4295fc213826cd7f0f4744cbbd89d2cb0"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCDataChannelConfiguration.h",
+        "bytes": 1653,
+        "sha256": "6ffb6928167fac2ca4460e1bf76e6f60048fcf5e0b2204082f63e138fc800251"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCDefaultVideoDecoderFactory.h",
+        "bytes": 889,
+        "sha256": "217eac5c461c1cb285d2b8a477ff3b54cf8fe749db1081a8bc1518a685a46428"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCDefaultVideoEncoderFactory.h",
+        "bytes": 1037,
+        "sha256": "e95ef53e8a59fd1a0428bdee4349025ec0131658c546060ec06bc80fda0b64e4"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCDispatcher.h",
+        "bytes": 1604,
+        "sha256": "e76921ca0a07064c9c00964d16b67c646a33c03aa004a55d1b3eb9b495993958"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCDtlsFingerprint.h",
+        "bytes": 1264,
+        "sha256": "1418c3b63f1923ec4d1dff0a57f4adaab00a10d619797d27a0001a7185eb5a69"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCDtmfSender.h",
+        "bytes": 2517,
+        "sha256": "f9cb67acb1efa1b999b79fe037a619728f31ea30fe2c525ee50ab746b8d75b97"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCEAGLVideoView.h",
+        "bytes": 1478,
+        "sha256": "93774a1cddc8f7201ba8af01f5383691d6bbe612a188e9a899919630ef160d40"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCEncodedImage.h",
+        "bytes": 1746,
+        "sha256": "aeaf4bb44898ce40e4fd81dadeeef48be01787b18959d713754d11a476035160"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCFieldTrials.h",
+        "bytes": 1461,
+        "sha256": "1e16289dfdd61c3ef603a99c80fba059bc13d7142da28dc31991f744eedbdc77"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCFileLogger.h",
+        "bytes": 2631,
+        "sha256": "88ef582e8976220a3513d9f837e194dc70e956c668019d172bb60f4d06733f1a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCFileVideoCapturer.h",
+        "bytes": 1457,
+        "sha256": "94232da252ed518b48209b115ab427c8b2b5e357e431348225249abc72267d9f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCH264ProfileLevelId.h",
+        "bytes": 1872,
+        "sha256": "6ab2e0a76bc535aca7f340880e66826dec241c3f845e528c622028daca70e87b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCI420Buffer.h",
+        "bytes": 693,
+        "sha256": "d868eea0c89fedc2666629b987b24852fe8603c4a131cb42572dbae0ad982389"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCIceCandidate.h",
+        "bytes": 1453,
+        "sha256": "991cafef402701603fe1bd9571e1126f1cb3ad8f5e299292d415e0000ec724fc"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCIceCandidateErrorEvent.h",
+        "bytes": 1651,
+        "sha256": "a261299c4410bfdcf24a29289f18bb7106cd68bae20b90c3df8a87a64c7a8dd2"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCIceServer.h",
+        "bytes": 4506,
+        "sha256": "96ac29518d75b96f71c4c498843496510b8fbb297f9667921ff3bd98299dc42b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCLegacyStatsReport.h",
+        "bytes": 1117,
+        "sha256": "d4e84adb391d69d0f120e1a4e3be4900ef9ae4d855fca3e824bc22cd93226f80"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCLogging.h",
+        "bytes": 2460,
+        "sha256": "736f070aa6eee94fd93e09a8b13b03a6ceb23950c56f1f42675899acab36b612"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMTLVideoView.h",
+        "bytes": 1238,
+        "sha256": "2dd6fe12936f18dfb5131ae3f86838cd6e357b7095736f860dfd87fe5b2e9056"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMacros.h",
+        "bytes": 2090,
+        "sha256": "c5a1630f4bb0188ee5fc1eefef149af73ab666e98178252d9d3bcebf9a291094"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMediaConstraints.h",
+        "bytes": 1762,
+        "sha256": "8f93f4f2016d48d947fab6dd64033dd12aec22eaae7f3a297f5c76f02cade1e1"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMediaSource.h",
+        "bytes": 885,
+        "sha256": "5f21eb276df3158df35a68d0e475c05708b8b0f3f5b878366269421a43ff45c5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMediaStream.h",
+        "bytes": 1631,
+        "sha256": "a5be4d0ce7aca440af069a6b37375ace6ac9f5a55e18be596d85c6aaf3865f4b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMediaStreamTrack.h",
+        "bytes": 1423,
+        "sha256": "82f57eb0d0943e58f1c2de7deef19563b8705cba33d26ed37a2d33113233c827"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMetrics.h",
+        "bytes": 834,
+        "sha256": "8345c18b6de97bbc55a4f6e1d9ff3cff7efe19910cf6d97f90e0f9d9ab2d0700"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMetricsSampleInfo.h",
+        "bytes": 1249,
+        "sha256": "f42400721f2fc2958243d7fe67cef0f217519501d8fe9de26683691d59409c7c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMutableI420Buffer.h",
+        "bytes": 800,
+        "sha256": "39acd5d401f942c0c1f4991b66cc3e103f20bb583d9b0e774791af822dcb3b7c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCMutableYUVPlanarBuffer.h",
+        "bytes": 884,
+        "sha256": "51c4d3703a10e689c8fabe099c6e7090f6d186584c52caad2b593b9fc914d354"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCNativeI420Buffer.h",
+        "bytes": 722,
+        "sha256": "a871e4d03b9b28a2f244cf8f44844b7d6d632feaddcc86404ab69550e203436d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCNativeMutableI420Buffer.h",
+        "bytes": 783,
+        "sha256": "a0402a848a3bd265fe4d837f2ad29f449efae6ea3c110c291c41ea8a3c103c34"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCNetworkMonitor.h",
+        "bytes": 667,
+        "sha256": "83f3f188218fb9015deb4ad81abc34f994a1398f3ec11c2e44a55f4803ccef77"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCPeerConnection.h",
+        "bytes": 17084,
+        "sha256": "fb072cda348b7a9cdbfbaf638c9a7b5594bafbf8cc988b977c383971d8a9bf48"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCPeerConnectionFactory.h",
+        "bytes": 5626,
+        "sha256": "115c2e18db5160de4b2a07559824c77eed16fa85373d48b025786bc3b9056bd5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCPeerConnectionFactoryOptions.h",
+        "bytes": 1092,
+        "sha256": "5efecc02e6c460c420e94dcb6ba0663f594dc2d417ae749893931d7b68f55c5e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtcpParameters.h",
+        "bytes": 828,
+        "sha256": "786b71f5cf53c50b9245134bcac38a29a1279fe9809c6df9b4d3e2ded92f8cdf"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpCapabilities.h",
+        "bytes": 919,
+        "sha256": "4adf327a3709926d19dc87619a55abe7a501d7eac977db49ed7029934d2a541c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpCodecCapability.h",
+        "bytes": 1758,
+        "sha256": "b309fb5642a1ec8e4bfda94a82c61d3ef66150606fb5bcdf30d4e3a7461b8287"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpCodecParameters.h",
+        "bytes": 2483,
+        "sha256": "fe9e502253b333d8913d4e20768f63ad208aaba68bfe799f4b740cca70fe462d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpEncodingParameters.h",
+        "bytes": 2554,
+        "sha256": "1b115d19287fae3710eb09cfb2eae0a0650d070261b3a9d05075f6de5f18e868"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpHeaderExtension.h",
+        "bytes": 980,
+        "sha256": "f228985e58229d950c0e8a0a0380b9224da2d5330c1df8d947c84bef5fdb3b24"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpHeaderExtensionCapability.h",
+        "bytes": 1211,
+        "sha256": "81e2db46ca5cefae15dc78386633878c3094abfdea89a227242625f340d105c4"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpParameters.h",
+        "bytes": 2287,
+        "sha256": "07760105f66cd369b04144994815dccbb481f076902e4580068de2d8753fbeb7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpReceiver.h",
+        "bytes": 3559,
+        "sha256": "c557abbd58565cb1078d8db921891655160d3a94c4f1d2f50b8bf06c02c2e770"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpSender.h",
+        "bytes": 1702,
+        "sha256": "2dcbf3ba00dcbd5450e79a68998d082516eb96e36707d64aab0da5eeb2b9bb20"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpSource.h",
+        "bytes": 2014,
+        "sha256": "e21473bc2e3e7839ce8108537575027d5e2c99f7f78ba5b890dd1de25dfd62e5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCRtpTransceiver.h",
+        "bytes": 7359,
+        "sha256": "8663654d47056dbf7ec9ceb9c09110472c9d9458ac3c5c3d34942a02898f1f80"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCSSLAdapter.h",
+        "bytes": 697,
+        "sha256": "3c3e17c93efc321012da8d2e91f4f503433c86fa66dbca842dd2e7b115448501"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCSSLCertificateVerifier.h",
+        "bytes": 692,
+        "sha256": "67e9ca71f36cf0dadda6f65ebcc08c0e6cc22c57d147bacc5e00450f46509f7d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCSessionDescription.h",
+        "bytes": 1421,
+        "sha256": "e2eda0df572420144c66f517349504071ba6e31b500796c57bdcab2d115a8123"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCStatisticsReport.h",
+        "bytes": 1897,
+        "sha256": "32f000f670b4ba423af55bed9f59c0e7dc59ce9c1be548233a1225093c1b706c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCTracing.h",
+        "bytes": 785,
+        "sha256": "fb04c6178b892f3169a9750880a3a65adf696806533467943a92e0a1563998ab"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoCapturer.h",
+        "bytes": 1036,
+        "sha256": "4f2dd94d5e2665d8b550d6b5b31511621a7702947c59196d60244e013f147264"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoCodecConstants.h",
+        "bytes": 625,
+        "sha256": "de7beff317d76cd41c4502bc346d6c10c1994e0230a514af2fc5e3f54397c9de"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoCodecInfo.h",
+        "bytes": 1453,
+        "sha256": "433a01fce61a6ff3c617d393fcd2787a6c5bbc4e2522f923eed1ddb3baeb48e9"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoDecoder.h",
+        "bytes": 1395,
+        "sha256": "e20a9ed8af02b17bbe5862681a89183570a3112ff29c78198b121b5552eec234"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoDecoderAV1.h",
+        "bytes": 1131,
+        "sha256": "1406261af59e09e4b85f5afa73713e04a1f0e9a6196ae8a29d091606889acb08"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoDecoderFactory.h",
+        "bytes": 1000,
+        "sha256": "5be7d305d903c5e03d08bb7a5d2429359c262461af2936086f010c4b66fafd84"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoDecoderFactoryH264.h",
+        "bytes": 643,
+        "sha256": "174b3f684ddeffa9ae598f56814181717ba4c6c0c166c85a3ffcfb86e33bfd4f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoDecoderH264.h",
+        "bytes": 859,
+        "sha256": "ee4fd1d49fe71e85c7138de86e0de8a9ebe1ed6c0dbd61d3260a25f1ab7123c3"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoDecoderVP8.h",
+        "bytes": 1119,
+        "sha256": "5115de503f30df575dd85ddd961be30dc6f937d6e5cd25fa007ff4d2b1ed4f3d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoDecoderVP9.h",
+        "bytes": 1153,
+        "sha256": "ea4b303f01f30331d2f9a95332d28dcc4da3e8907e9492459f1dc28e9427c5d1"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoder.h",
+        "bytes": 2398,
+        "sha256": "332713da4cf565f0bda8d051448df5ddfd9602a2e90214b7f092363750430bba"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoderAV1.h",
+        "bytes": 1327,
+        "sha256": "86506afc8d2d6e6ac6989eaa643c8b1d0eef4c57d7a86442a156042b1a932b81"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoderFactory.h",
+        "bytes": 2510,
+        "sha256": "29ec7fff2875acd6ac1448ba2bdbb53051f732e743ffe3b5971a27be15ee8932"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoderFactoryH264.h",
+        "bytes": 643,
+        "sha256": "fd2a1f7896d370de56f764beb08eea00d96d38d0469785ccf473b2441cbb986c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoderH264.h",
+        "bytes": 942,
+        "sha256": "af0342e3eb9af597a95854bad42ce384abc5cd525a8cf4e4310ad3e192b223d3"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoderQpThresholds.h",
+        "bytes": 869,
+        "sha256": "168446386b4a60e9ce12a983ac5bfe02e6b520809baa2cd47f8c90c05d1756d7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoderSettings.h",
+        "bytes": 1281,
+        "sha256": "9cee87a96f62bdec65cf2687c65e3105aaecbc0d67ec0c310309083d7d4b8850"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoderVP8.h",
+        "bytes": 1293,
+        "sha256": "15c285e75e981452280c16a33da01ddd0da1fa81428ebe4fcc6bdfad507c6bd7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoEncoderVP9.h",
+        "bytes": 1336,
+        "sha256": "e6cb50f50460355bf2ed710fc1e9ec7603c402cfb69f1b3f4ceb35aa66545bf2"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoFrame.h",
+        "bytes": 1910,
+        "sha256": "f1e92e545812a09b1195649ad468360f7d9dc74fe153d97880aa54e70cd823b7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoFrameBuffer.h",
+        "bytes": 1315,
+        "sha256": "4de08bf0f0c4c0edb395922ca3f66591eb6c5ea32db716bf0016a22946832e4a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoRenderer.h",
+        "bytes": 1047,
+        "sha256": "3a38ff991169a6ac49026c05893f3803d48fcd12f776052f02498b025f57cc82"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoSource.h",
+        "bytes": 1253,
+        "sha256": "f25afe454fb27aa47b37048315aa4d9fcf00fb05115715fac678e969a026fbbf"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoTrack.h",
+        "bytes": 1162,
+        "sha256": "f6fc16b716bebd86cbe238a9e9095a30cbc9eca60504d338f5f7fcedeb39f39c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCVideoViewShading.h",
+        "bytes": 1366,
+        "sha256": "547455720fa05b753fa969480ef044ac05beb66a79f4331727ad7859615f3515"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/RTCYUVPlanarBuffer.h",
+        "bytes": 1649,
+        "sha256": "bb04f014c83e3129cf2d1e02355b5966e3966f362baa97593a37a7508b1c9350"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/UIDevice+RTCDevice.h",
+        "bytes": 501,
+        "sha256": "ed640398833fc3a1a6388ea3586edc1ee345fc0258ea8f8602f298f86467575c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Headers/WebRTC.h",
+        "bytes": 3974,
+        "sha256": "23374d0253b5c558604895a2652075ac999409454aa0610ddb449b088b53825f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Info.plist",
+        "bytes": 778,
+        "sha256": "8f6fbad08f39416b85b348f2756ce1f41b2f878f388fbed7d5d9ced60a579f2c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/Modules/module.modulemap",
+        "bytes": 93,
+        "sha256": "3cb671b4908a77ed66fa372f5d29b7939faf6a9a82dfe76e084cc54f6aa48739"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/PrivacyInfo.xcprivacy",
+        "bytes": 845,
+        "sha256": "eb9337f2dee5992f74ae2b10f78f526d3eec1da8cfde029131081c0b18579614"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/WebRTC",
+        "bytes": 29637472,
+        "sha256": "67d4f3a466b81b92e869ab0e63ffc493b4a1b9d0faab0188c1adb20a450a101d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-x86_64_arm64-simulator/WebRTC.framework/_CodeSignature/CodeResources",
+        "bytes": 25052,
+        "sha256": "14dd79937391f0d4a33c1ce537d018150fb80b9ac578f622e74feddfa736cd9e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Headers",
+        "link": "Versions/Current/Headers"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Modules",
+        "link": "Versions/Current/Modules"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Resources",
+        "link": "Versions/Current/Resources"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCAudioSource.h",
+        "bytes": 1027,
+        "sha256": "a6f779223cf65891bd5964e516a340e32bba285147b8311691dfca008a724450"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCAudioTrack.h",
+        "bytes": 822,
+        "sha256": "443c3655c59902748f77299f32ab674aa9bea68928a0767e38ca73c1aea049cd"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCCVPixelBuffer.h",
+        "bytes": 1942,
+        "sha256": "bf4c5513bf9ad31a59d1896ecf2e9e2721d239ceea9a5ab28fbb96cced326c48"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCCallbackLogger.h",
+        "bytes": 1442,
+        "sha256": "2f9d7f7af93170e993bfc7872d0b0ed167418c86bf64c708fa2235d21c8bd451"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCCameraVideoCapturer.h",
+        "bytes": 2565,
+        "sha256": "73a4d02c4a5a50e4faa8aa166c0c34b1a10ee234fd48a6dbe10f4cc9e929cef5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCCertificate.h",
+        "bytes": 1787,
+        "sha256": "829bf28d2c989d489e01a6a1094dcd3c5df819a21a2649be99203d33f60f686d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCCodecSpecificInfo.h",
+        "bytes": 725,
+        "sha256": "2c0bfc54566e8c833a0b8641be5005ea4e2646cae863d0ff09d4052cc6790104"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCCodecSpecificInfoH264.h",
+        "bytes": 1009,
+        "sha256": "05fdff6dc23149c2096f0fe04f7b152be8c61e08f2e8f08def64b24de0ad790d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCConfiguration.h",
+        "bytes": 9929,
+        "sha256": "da7b60c5c2532d3c9e1dc3a511567dc6c330437a296358eabfc11e14ca2fb35e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCCryptoOptions.h",
+        "bytes": 2993,
+        "sha256": "22d274a35fc6fdc83a61394fa139ec1de3e03724f8ceffdf5679f8e1687cf2c0"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCDataChannel.h",
+        "bytes": 4031,
+        "sha256": "3c35ce615ce97bcb0d8cdd7d034f54b4295fc213826cd7f0f4744cbbd89d2cb0"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCDataChannelConfiguration.h",
+        "bytes": 1653,
+        "sha256": "6ffb6928167fac2ca4460e1bf76e6f60048fcf5e0b2204082f63e138fc800251"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCDefaultVideoDecoderFactory.h",
+        "bytes": 889,
+        "sha256": "217eac5c461c1cb285d2b8a477ff3b54cf8fe749db1081a8bc1518a685a46428"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCDefaultVideoEncoderFactory.h",
+        "bytes": 1037,
+        "sha256": "e95ef53e8a59fd1a0428bdee4349025ec0131658c546060ec06bc80fda0b64e4"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCDispatcher.h",
+        "bytes": 1604,
+        "sha256": "e76921ca0a07064c9c00964d16b67c646a33c03aa004a55d1b3eb9b495993958"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCDtlsFingerprint.h",
+        "bytes": 1264,
+        "sha256": "1418c3b63f1923ec4d1dff0a57f4adaab00a10d619797d27a0001a7185eb5a69"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCDtmfSender.h",
+        "bytes": 2517,
+        "sha256": "f9cb67acb1efa1b999b79fe037a619728f31ea30fe2c525ee50ab746b8d75b97"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCEncodedImage.h",
+        "bytes": 1746,
+        "sha256": "aeaf4bb44898ce40e4fd81dadeeef48be01787b18959d713754d11a476035160"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCFieldTrials.h",
+        "bytes": 1461,
+        "sha256": "1e16289dfdd61c3ef603a99c80fba059bc13d7142da28dc31991f744eedbdc77"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCFileLogger.h",
+        "bytes": 2631,
+        "sha256": "88ef582e8976220a3513d9f837e194dc70e956c668019d172bb60f4d06733f1a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCFileVideoCapturer.h",
+        "bytes": 1457,
+        "sha256": "94232da252ed518b48209b115ab427c8b2b5e357e431348225249abc72267d9f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCH264ProfileLevelId.h",
+        "bytes": 1872,
+        "sha256": "6ab2e0a76bc535aca7f340880e66826dec241c3f845e528c622028daca70e87b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCI420Buffer.h",
+        "bytes": 693,
+        "sha256": "d868eea0c89fedc2666629b987b24852fe8603c4a131cb42572dbae0ad982389"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCIceCandidate.h",
+        "bytes": 1453,
+        "sha256": "991cafef402701603fe1bd9571e1126f1cb3ad8f5e299292d415e0000ec724fc"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCIceCandidateErrorEvent.h",
+        "bytes": 1651,
+        "sha256": "a261299c4410bfdcf24a29289f18bb7106cd68bae20b90c3df8a87a64c7a8dd2"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCIceServer.h",
+        "bytes": 4506,
+        "sha256": "96ac29518d75b96f71c4c498843496510b8fbb297f9667921ff3bd98299dc42b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCLegacyStatsReport.h",
+        "bytes": 1117,
+        "sha256": "d4e84adb391d69d0f120e1a4e3be4900ef9ae4d855fca3e824bc22cd93226f80"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCLogging.h",
+        "bytes": 2460,
+        "sha256": "736f070aa6eee94fd93e09a8b13b03a6ceb23950c56f1f42675899acab36b612"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMTLNSVideoView.h",
+        "bytes": 689,
+        "sha256": "85b9d39b38a2c24f4919cb9e25df254943db10458db3421c222d6e27a0113c6f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMacros.h",
+        "bytes": 2090,
+        "sha256": "c5a1630f4bb0188ee5fc1eefef149af73ab666e98178252d9d3bcebf9a291094"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMediaConstraints.h",
+        "bytes": 1762,
+        "sha256": "8f93f4f2016d48d947fab6dd64033dd12aec22eaae7f3a297f5c76f02cade1e1"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMediaSource.h",
+        "bytes": 885,
+        "sha256": "5f21eb276df3158df35a68d0e475c05708b8b0f3f5b878366269421a43ff45c5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMediaStream.h",
+        "bytes": 1631,
+        "sha256": "a5be4d0ce7aca440af069a6b37375ace6ac9f5a55e18be596d85c6aaf3865f4b"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMediaStreamTrack.h",
+        "bytes": 1423,
+        "sha256": "82f57eb0d0943e58f1c2de7deef19563b8705cba33d26ed37a2d33113233c827"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMetrics.h",
+        "bytes": 834,
+        "sha256": "8345c18b6de97bbc55a4f6e1d9ff3cff7efe19910cf6d97f90e0f9d9ab2d0700"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMetricsSampleInfo.h",
+        "bytes": 1249,
+        "sha256": "f42400721f2fc2958243d7fe67cef0f217519501d8fe9de26683691d59409c7c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMutableI420Buffer.h",
+        "bytes": 800,
+        "sha256": "39acd5d401f942c0c1f4991b66cc3e103f20bb583d9b0e774791af822dcb3b7c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCMutableYUVPlanarBuffer.h",
+        "bytes": 884,
+        "sha256": "51c4d3703a10e689c8fabe099c6e7090f6d186584c52caad2b593b9fc914d354"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCNativeI420Buffer.h",
+        "bytes": 722,
+        "sha256": "a871e4d03b9b28a2f244cf8f44844b7d6d632feaddcc86404ab69550e203436d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCNativeMutableI420Buffer.h",
+        "bytes": 783,
+        "sha256": "a0402a848a3bd265fe4d837f2ad29f449efae6ea3c110c291c41ea8a3c103c34"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCPeerConnection.h",
+        "bytes": 17084,
+        "sha256": "fb072cda348b7a9cdbfbaf638c9a7b5594bafbf8cc988b977c383971d8a9bf48"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCPeerConnectionFactory.h",
+        "bytes": 5626,
+        "sha256": "115c2e18db5160de4b2a07559824c77eed16fa85373d48b025786bc3b9056bd5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCPeerConnectionFactoryOptions.h",
+        "bytes": 1092,
+        "sha256": "5efecc02e6c460c420e94dcb6ba0663f594dc2d417ae749893931d7b68f55c5e"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtcpParameters.h",
+        "bytes": 828,
+        "sha256": "786b71f5cf53c50b9245134bcac38a29a1279fe9809c6df9b4d3e2ded92f8cdf"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpCapabilities.h",
+        "bytes": 919,
+        "sha256": "4adf327a3709926d19dc87619a55abe7a501d7eac977db49ed7029934d2a541c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpCodecCapability.h",
+        "bytes": 1758,
+        "sha256": "b309fb5642a1ec8e4bfda94a82c61d3ef66150606fb5bcdf30d4e3a7461b8287"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpCodecParameters.h",
+        "bytes": 2483,
+        "sha256": "fe9e502253b333d8913d4e20768f63ad208aaba68bfe799f4b740cca70fe462d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpEncodingParameters.h",
+        "bytes": 2554,
+        "sha256": "1b115d19287fae3710eb09cfb2eae0a0650d070261b3a9d05075f6de5f18e868"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpHeaderExtension.h",
+        "bytes": 980,
+        "sha256": "f228985e58229d950c0e8a0a0380b9224da2d5330c1df8d947c84bef5fdb3b24"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpHeaderExtensionCapability.h",
+        "bytes": 1211,
+        "sha256": "81e2db46ca5cefae15dc78386633878c3094abfdea89a227242625f340d105c4"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpParameters.h",
+        "bytes": 2287,
+        "sha256": "07760105f66cd369b04144994815dccbb481f076902e4580068de2d8753fbeb7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpReceiver.h",
+        "bytes": 3559,
+        "sha256": "c557abbd58565cb1078d8db921891655160d3a94c4f1d2f50b8bf06c02c2e770"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpSender.h",
+        "bytes": 1702,
+        "sha256": "2dcbf3ba00dcbd5450e79a68998d082516eb96e36707d64aab0da5eeb2b9bb20"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpSource.h",
+        "bytes": 2014,
+        "sha256": "e21473bc2e3e7839ce8108537575027d5e2c99f7f78ba5b890dd1de25dfd62e5"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCRtpTransceiver.h",
+        "bytes": 7359,
+        "sha256": "8663654d47056dbf7ec9ceb9c09110472c9d9458ac3c5c3d34942a02898f1f80"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCSSLAdapter.h",
+        "bytes": 697,
+        "sha256": "3c3e17c93efc321012da8d2e91f4f503433c86fa66dbca842dd2e7b115448501"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCSSLCertificateVerifier.h",
+        "bytes": 692,
+        "sha256": "67e9ca71f36cf0dadda6f65ebcc08c0e6cc22c57d147bacc5e00450f46509f7d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCSessionDescription.h",
+        "bytes": 1421,
+        "sha256": "e2eda0df572420144c66f517349504071ba6e31b500796c57bdcab2d115a8123"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCStatisticsReport.h",
+        "bytes": 1897,
+        "sha256": "32f000f670b4ba423af55bed9f59c0e7dc59ce9c1be548233a1225093c1b706c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCTracing.h",
+        "bytes": 785,
+        "sha256": "fb04c6178b892f3169a9750880a3a65adf696806533467943a92e0a1563998ab"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoCapturer.h",
+        "bytes": 1036,
+        "sha256": "4f2dd94d5e2665d8b550d6b5b31511621a7702947c59196d60244e013f147264"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoCodecInfo.h",
+        "bytes": 1453,
+        "sha256": "433a01fce61a6ff3c617d393fcd2787a6c5bbc4e2522f923eed1ddb3baeb48e9"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoDecoder.h",
+        "bytes": 1395,
+        "sha256": "e20a9ed8af02b17bbe5862681a89183570a3112ff29c78198b121b5552eec234"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderAV1.h",
+        "bytes": 1131,
+        "sha256": "1406261af59e09e4b85f5afa73713e04a1f0e9a6196ae8a29d091606889acb08"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderFactory.h",
+        "bytes": 1000,
+        "sha256": "5be7d305d903c5e03d08bb7a5d2429359c262461af2936086f010c4b66fafd84"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderFactoryH264.h",
+        "bytes": 643,
+        "sha256": "174b3f684ddeffa9ae598f56814181717ba4c6c0c166c85a3ffcfb86e33bfd4f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderH264.h",
+        "bytes": 859,
+        "sha256": "ee4fd1d49fe71e85c7138de86e0de8a9ebe1ed6c0dbd61d3260a25f1ab7123c3"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderVP8.h",
+        "bytes": 1119,
+        "sha256": "5115de503f30df575dd85ddd961be30dc6f937d6e5cd25fa007ff4d2b1ed4f3d"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoDecoderVP9.h",
+        "bytes": 1153,
+        "sha256": "ea4b303f01f30331d2f9a95332d28dcc4da3e8907e9492459f1dc28e9427c5d1"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoder.h",
+        "bytes": 2398,
+        "sha256": "332713da4cf565f0bda8d051448df5ddfd9602a2e90214b7f092363750430bba"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderAV1.h",
+        "bytes": 1327,
+        "sha256": "86506afc8d2d6e6ac6989eaa643c8b1d0eef4c57d7a86442a156042b1a932b81"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderFactory.h",
+        "bytes": 2510,
+        "sha256": "29ec7fff2875acd6ac1448ba2bdbb53051f732e743ffe3b5971a27be15ee8932"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderFactoryH264.h",
+        "bytes": 643,
+        "sha256": "fd2a1f7896d370de56f764beb08eea00d96d38d0469785ccf473b2441cbb986c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderH264.h",
+        "bytes": 942,
+        "sha256": "af0342e3eb9af597a95854bad42ce384abc5cd525a8cf4e4310ad3e192b223d3"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderQpThresholds.h",
+        "bytes": 869,
+        "sha256": "168446386b4a60e9ce12a983ac5bfe02e6b520809baa2cd47f8c90c05d1756d7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderSettings.h",
+        "bytes": 1281,
+        "sha256": "9cee87a96f62bdec65cf2687c65e3105aaecbc0d67ec0c310309083d7d4b8850"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderVP8.h",
+        "bytes": 1293,
+        "sha256": "15c285e75e981452280c16a33da01ddd0da1fa81428ebe4fcc6bdfad507c6bd7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoEncoderVP9.h",
+        "bytes": 1336,
+        "sha256": "e6cb50f50460355bf2ed710fc1e9ec7603c402cfb69f1b3f4ceb35aa66545bf2"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoFrame.h",
+        "bytes": 1910,
+        "sha256": "f1e92e545812a09b1195649ad468360f7d9dc74fe153d97880aa54e70cd823b7"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoFrameBuffer.h",
+        "bytes": 1315,
+        "sha256": "4de08bf0f0c4c0edb395922ca3f66591eb6c5ea32db716bf0016a22946832e4a"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoRenderer.h",
+        "bytes": 1047,
+        "sha256": "3a38ff991169a6ac49026c05893f3803d48fcd12f776052f02498b025f57cc82"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoSource.h",
+        "bytes": 1253,
+        "sha256": "f25afe454fb27aa47b37048315aa4d9fcf00fb05115715fac678e969a026fbbf"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoTrack.h",
+        "bytes": 1162,
+        "sha256": "f6fc16b716bebd86cbe238a9e9095a30cbc9eca60504d338f5f7fcedeb39f39c"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCVideoViewShading.h",
+        "bytes": 1366,
+        "sha256": "547455720fa05b753fa969480ef044ac05beb66a79f4331727ad7859615f3515"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/RTCYUVPlanarBuffer.h",
+        "bytes": 1649,
+        "sha256": "bb04f014c83e3129cf2d1e02355b5966e3966f362baa97593a37a7508b1c9350"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Headers/WebRTC.h",
+        "bytes": 3666,
+        "sha256": "aea7de41a18348c27afdd494b48e694eeb411cec40deb0b9c129ba2d8841bd3f"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Modules/module.modulemap",
+        "bytes": 93,
+        "sha256": "3cb671b4908a77ed66fa372f5d29b7939faf6a9a82dfe76e084cc54f6aa48739"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Resources/Info.plist",
+        "bytes": 1017,
+        "sha256": "e3a7119630cd6321e71aa6e79a0ed197e82fcefc224995ea5456b1c5f23fc775"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
+        "bytes": 845,
+        "sha256": "eb9337f2dee5992f74ae2b10f78f526d3eec1da8cfde029131081c0b18579614"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/A/WebRTC",
+        "bytes": 29312768,
+        "sha256": "e66bedb4d1b6ea155097e7b19551e47c2c51ec68aee9f2099c4380b1ca404bff"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/Versions/Current",
+        "link": "A"
+      },
+      {
+        "path": "artifacts/webrtc/WebRTC/WebRTC.xcframework/macos-x86_64_arm64/WebRTC.framework/WebRTC",
+        "link": "Versions/Current/WebRTC"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/HEAD",
+        "bytes": 41,
+        "sha256": "c5a0d5d8f7513a99e077254e5bcbc1b9c89a435c2adcd2bbc2e8f6d4c0124547"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/config",
+        "bytes": 306,
+        "sha256": "bf7223af66d0c6c5f7fa7f338d281ba29f55e5cba6f2d39e7f92adbb7f9e8f1d"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/description",
+        "bytes": 73,
+        "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/applypatch-msg.sample",
+        "bytes": 478,
+        "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/commit-msg.sample",
+        "bytes": 896,
+        "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/fsmonitor-watchman.sample",
+        "bytes": 4726,
+        "sha256": "e0549964e93897b519bd8e333c037e51fff0f88ba13e086a331592bf801fa1d0"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/post-update.sample",
+        "bytes": 189,
+        "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/pre-applypatch.sample",
+        "bytes": 424,
+        "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/pre-commit.sample",
+        "bytes": 1649,
+        "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/pre-merge-commit.sample",
+        "bytes": 416,
+        "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/pre-push.sample",
+        "bytes": 1374,
+        "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/pre-rebase.sample",
+        "bytes": 4898,
+        "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/pre-receive.sample",
+        "bytes": 544,
+        "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/prepare-commit-msg.sample",
+        "bytes": 1492,
+        "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/push-to-checkout.sample",
+        "bytes": 2783,
+        "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/sendemail-validate.sample",
+        "bytes": 2308,
+        "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/hooks/update.sample",
+        "bytes": 3650,
+        "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/index",
+        "bytes": 1180,
+        "sha256": "f082c34f797baf7358c1687a75f36501d629afe1739fc96c557734e65857369f"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/info/exclude",
+        "bytes": 240,
+        "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/logs/HEAD",
+        "bytes": 471,
+        "sha256": "b9961422a3a650ab52afd76f8ee5e24c6d2e3ebd54b9ae293c7b8a24b4643c4b"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/logs/refs/heads/latest",
+        "bytes": 268,
+        "sha256": "e94dd2cbd5c4b3162ab105c4cd6ec44535bafb5a7c5019f439fce98830b003ec"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/logs/refs/remotes/origin/HEAD",
+        "bytes": 268,
+        "sha256": "e94dd2cbd5c4b3162ab105c4cd6ec44535bafb5a7c5019f439fce98830b003ec"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/objects/pack/pack-e4e16a26ba8171c58f1aedb5b7261506f9c4425b.idx",
+        "bytes": 34980,
+        "sha256": "c76ec7a75cd5b48526002baa70f80b0c6b9b1c69143e2787bc1f93e560d6b51e"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/objects/pack/pack-e4e16a26ba8171c58f1aedb5b7261506f9c4425b.pack",
+        "bytes": 303562,
+        "sha256": "fd3953a702fe60b2618a0d7ff3e6ece4f24f50d6e9c1a846b78885fc026b0f48"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/objects/pack/pack-e4e16a26ba8171c58f1aedb5b7261506f9c4425b.rev",
+        "bytes": 4896,
+        "sha256": "29d6f6b3c62a72aec00d7306cbe4e32ef340383c2be8ee4e3160c5d1f9a543a0"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/packed-refs",
+        "bytes": 4871,
+        "sha256": "39aaa270d7b9b892221d0b693c756986fa7d8ec84f78ab6d4c1f245379d031fc"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/refs/heads/latest",
+        "bytes": 41,
+        "sha256": "c5a0d5d8f7513a99e077254e5bcbc1b9c89a435c2adcd2bbc2e8f6d4c0124547"
+      },
+      {
+        "path": "checkouts/WebRTC/.git/refs/remotes/origin/HEAD",
+        "bytes": 32,
+        "sha256": "3f5c258fdba0b29ac5889e82944a804fac80bdb05a3fabbdb8796b7fc765eab2"
+      },
+      {
+        "path": "checkouts/WebRTC/.github/workflows/webrtc-build.yml",
+        "bytes": 1838,
+        "sha256": "7337814fa8fa1cdb775225bd94d25031c287bc265cf8d7525f5e30f815633466"
+      },
+      {
+        "path": "checkouts/WebRTC/.github/workflows/webrtc-release.yml",
+        "bytes": 1315,
+        "sha256": "e810493da426b75ad3179cd7a3b4f0326651bdff56fafaaa6a55458762150cfa"
+      },
+      {
+        "path": "checkouts/WebRTC/.gitignore",
+        "bytes": 124,
+        "sha256": "dc5458add060653003710343348c54cf0cdf12b6ccd8b35000796a8c61e09c04"
+      },
+      {
+        "path": "checkouts/WebRTC/LICENSE.md",
+        "bytes": 2992,
+        "sha256": "843529896bae499c92af3ecade86855128f930334ba97530695ccecef56e966d"
+      },
+      {
+        "path": "checkouts/WebRTC/Package.swift",
+        "bytes": 550,
+        "sha256": "49103de666df6bfbd121e5c99f74cd4389a4ff91d50dab03a1c0dbf3a98368ff"
+      },
+      {
+        "path": "checkouts/WebRTC/README.md",
+        "bytes": 4809,
+        "sha256": "1388cc2bf3597e9cdf2a2b5b17f1f9366579c17f926dcb5f436bd5b54cd5c984"
+      },
+      {
+        "path": "checkouts/WebRTC/WebRTC-lib.podspec",
+        "bytes": 927,
+        "sha256": "8f59c8b06e941bc6f2ce5ea7d60a49e136495b1bfeaf1eb1bc8bbf64ebc6a4f1"
+      },
+      {
+        "path": "checkouts/WebRTC/WebRTC.json",
+        "bytes": 6489,
+        "sha256": "86fc1119775fbacdca9072e56b6ef711a5a89642267166ee65241dd037eaab94"
+      },
+      {
+        "path": "checkouts/WebRTC/scripts/build.sh",
+        "bytes": 10869,
+        "sha256": "5a3854f33e260d5598b71a4e4877d83f465b0804d3d8c3a31678755d58301595"
+      },
+      {
+        "path": "checkouts/WebRTC/scripts/clean.sh",
+        "bytes": 50,
+        "sha256": "fecccfef4ac324f285534b4e48590a812cb7142c426a1032b74bd3b45b8b95be"
+      },
+      {
+        "path": "checkouts/WebRTC/scripts/gn-args",
+        "bytes": 69829,
+        "sha256": "86bd8b2f1d0f9d68078da2ac3b9c7627eeafce499293bb2db511a4ea055a6b80"
+      },
+      {
+        "path": "checkouts/WebRTC/scripts/release.py",
+        "bytes": 8903,
+        "sha256": "952c784d4f1a005c7cd98d3c938c84f560cdcf5d69bf954d0af8aa8ce1d73287"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/HEAD",
+        "bytes": 23,
+        "sha256": "960fc5451fd1051f79f62a4e5bf6d496d3fde9d8af096c8e2a522f9d0f93772c"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/config",
+        "bytes": 173,
+        "sha256": "b07b94e9e966e59e81e4821cab7c737ae35e3f7c5e8b4931f698806b792b0414"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/description",
+        "bytes": 73,
+        "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/applypatch-msg.sample",
+        "bytes": 478,
+        "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/commit-msg.sample",
+        "bytes": 896,
+        "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/fsmonitor-watchman.sample",
+        "bytes": 4726,
+        "sha256": "e0549964e93897b519bd8e333c037e51fff0f88ba13e086a331592bf801fa1d0"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/post-update.sample",
+        "bytes": 189,
+        "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/pre-applypatch.sample",
+        "bytes": 424,
+        "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/pre-commit.sample",
+        "bytes": 1649,
+        "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/pre-merge-commit.sample",
+        "bytes": 416,
+        "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/pre-push.sample",
+        "bytes": 1374,
+        "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/pre-rebase.sample",
+        "bytes": 4898,
+        "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/pre-receive.sample",
+        "bytes": 544,
+        "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/prepare-commit-msg.sample",
+        "bytes": 1492,
+        "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/push-to-checkout.sample",
+        "bytes": 2783,
+        "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/sendemail-validate.sample",
+        "bytes": 2308,
+        "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/hooks/update.sample",
+        "bytes": 3650,
+        "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/info/exclude",
+        "bytes": 240,
+        "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/objects/pack/pack-e4e16a26ba8171c58f1aedb5b7261506f9c4425b.idx",
+        "bytes": 34980,
+        "sha256": "c76ec7a75cd5b48526002baa70f80b0c6b9b1c69143e2787bc1f93e560d6b51e"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/objects/pack/pack-e4e16a26ba8171c58f1aedb5b7261506f9c4425b.pack",
+        "bytes": 303562,
+        "sha256": "fd3953a702fe60b2618a0d7ff3e6ece4f24f50d6e9c1a846b78885fc026b0f48"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/objects/pack/pack-e4e16a26ba8171c58f1aedb5b7261506f9c4425b.rev",
+        "bytes": 4896,
+        "sha256": "29d6f6b3c62a72aec00d7306cbe4e32ef340383c2be8ee4e3160c5d1f9a543a0"
+      },
+      {
+        "path": "repositories/WebRTC-7712468d/packed-refs",
+        "bytes": 4745,
+        "sha256": "bde7abd008ef8be57b9d4692f5c4aa338628145df36e7001fad099849da31ec0"
+      },
+      {
+        "path": "workspace-state.json",
+        "bytes": 1230,
+        "sha256": "176c717dcd7c1d93d99f1d100ac4b178acd286c66ac00bc1a7dae168d29c1ea9"
+      }
+    ]
+  }
+]

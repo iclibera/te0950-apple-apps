@@ -1,0 +1,144 @@
+name: TE0950Vision
+options:
+  bundleIdPrefix: uk.private
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: "2BJ8ADN2G9"
+    CODE_SIGN_STYLE: Automatic
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+packages:
+  WebRTC:
+    url: https://github.com/stasel/WebRTC.git
+    exactVersion: 158.0.0
+targets:
+  TE0950Core:
+    type: framework
+    platform: iOS
+    sources: [Sources/Core]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uk.private.TE0950Vision.Core
+        GENERATE_INFOPLIST_FILE: YES
+  TE0950Vision:
+    type: application
+    platform: iOS
+    sources: [Sources/App, Assets.xcassets]
+    dependencies:
+      - target: TE0950Core
+      - package: WebRTC
+        product: WebRTC
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uk.private.TE0950Vision
+        PRODUCT_NAME: TE0950Vision
+        INFOPLIST_FILE: Config/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "17"
+      configs:
+        Debug:
+          INFOPLIST_FILE: Config/Info-Debug.plist
+  TE0950CoreTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests/CoreTests]
+    dependencies:
+      - target: TE0950Core
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+  TE0950AppTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests/AppTests]
+    dependencies:
+      - target: TE0950Vision
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  TE0950RelayTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Mock/RelayIntegrationTests.swift]
+    dependencies:
+      - target: TE0950Vision
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  TE0950MockHarness:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Mock/SetupMockTests.swift]
+    dependencies:
+      - target: TE0950Vision
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/TE0950Vision.app/TE0950Vision"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  TE0950MockUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Mock/ViewerMockUITests.swift]
+    dependencies:
+      - target: TE0950Vision
+    settings:
+      base:
+        INFOPLIST_FILE: Config/MockUITests-Info.plist
+        TEST_TARGET_NAME: TE0950Vision
+  TE0950LeaseUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Mock/ShortLeaseUITests.swift]
+    dependencies:
+      - target: TE0950Vision
+    settings:
+      base:
+        INFOPLIST_FILE: Config/MockUITests-Info.plist
+        TEST_TARGET_NAME: TE0950Vision
+  TE0950UITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Tests/UITests]
+    dependencies:
+      - target: TE0950Vision
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: TE0950Vision
+schemes:
+  TE0950RelayHarness:
+    build:
+      targets:
+        TE0950Vision: all
+    test:
+      targets: [TE0950RelayTests]
+  TE0950Vision:
+    build:
+      targets:
+        TE0950Vision: all
+    test:
+      targets: [TE0950CoreTests, TE0950AppTests, TE0950UITests]
+      gatherCoverageData: true
+  TE0950MockHarness:
+    build:
+      targets:
+        TE0950Vision: all
+    test:
+      targets: [TE0950MockHarness, TE0950MockUITests]
+  TE0950LeaseHarness:
+    build:
+      targets:
+        TE0950Vision: all
+    test:
+      targets: [TE0950MockHarness, TE0950LeaseUITests]

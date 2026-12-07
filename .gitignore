@@ -1,0 +1,6 @@
+payloads/
+SourcePackages/
+.restore-check/
+**/.build/
+**/dist/
+**/.DS_Store
